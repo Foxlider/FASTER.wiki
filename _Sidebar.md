@@ -1,0 +1,19 @@
+## Main
+
+### [Steam Updater](https://github.com/Foxlider/FASTER/wiki/Steam-Updater-Page)
+### [Steam Mods](https://github.com/Foxlider/FASTER/wiki/Steam-Mods-page)
+### [Local Mods](https://github.com/Foxlider/FASTER/wiki/Local-Mods-Page)
+### [Server Status](https://github.com/Foxlider/FASTER/wiki/Server-Status-Page)
+***
+## Server profiles
+
+### [Server Profile](https://github.com/Foxlider/FASTER/wiki/Profile-Page)
+#### - [Profile](https://github.com/Foxlider/FASTER/wiki/Profile-Page#profile)
+#### - [Missions](https://github.com/Foxlider/FASTER/wiki/Profile-Page#missions)
+#### - [Server](https://github.com/Foxlider/FASTER/wiki/Profile-Page#server)
+#### - [Performance](https://github.com/Foxlider/FASTER/wiki/Profile-Page#performance)
+***
+## Other
+
+### Settings
+### About
