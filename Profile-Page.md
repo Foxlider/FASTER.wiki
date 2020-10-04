@@ -33,11 +33,16 @@ The number of loaded mods is displayed at the bottom of the modlist
 
 **Name** The mod's name
 
-
-You can right click the Profile name at the bottom to display a few options such as : 
+### Bottom Panel
+**Profile Name** You can right click the Profile name at the bottom to display a few options such as : 
 - Open File Location : Will open the profile's location on disk
 - Delete Profile : Will (obviously) delete the profile
 If you hover on the profile name, the profile's ID is displayed
+
+**Save Button** The save button will save the current settings and write the arma3 config files
+
+**Launch Button** This will launch the Arma3 Server and copy the command line to clipboard. If headless clients are activated, they will be launched and their command line copied to clipboard.
+> __Note :__ The Launch Button does not update the config files so you can manually edit them if you want. You must press the Save Button to update them (Ex. when changing a mission)
 
 ## Missions
 ![Missions](https://user-images.githubusercontent.com/19773387/95013028-b71f8500-063d-11eb-9b56-03b0ac4708a3.png)
