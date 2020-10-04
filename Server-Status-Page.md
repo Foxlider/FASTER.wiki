@@ -14,6 +14,9 @@
 
 ### Process Panel
 ![Example](https://user-images.githubusercontent.com/19773387/95015745-faceba80-064e-11eb-938a-dd72fcfec6cd.png)
+
+> __Note__ Each process get its own color. All the instances of arma3server are detected, including x86, x64 and headless clients
+
 **Process ID** The arma3server process ID in the system Task Manager
 
 **CPU Graph** The CPU usage graph of that arma3server process instance
