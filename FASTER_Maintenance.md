@@ -1,7 +1,8 @@
 ## FASTER Maintenance Module
 
 ### Main Menu
-As of 1.7, there are a few options available for Maintenance
+As of 1.7, there are a few options available for Maintenance.
+FASTER will be released with the `FASTER_Maintenance.exe` executable. 
 Just press the number of the menu on you keyboard to access the option
 
 1. [FASTER Settings Backup](https://github.com/Foxlider/FASTER/wiki/_new#faster-settings-backup)
