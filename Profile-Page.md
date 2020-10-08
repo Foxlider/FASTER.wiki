@@ -189,7 +189,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 ### Performance Tweaks
 These parameters are used to set the Basic.cfg file. The default parameters are the arma3 default and should be enough for most users. 
 Don't tweak them unless you know what you are doing as this could cause network issues and performance issues.
-Some presets are available depending on your network speed
+Some presets are available depending on your network speed  
 ![presets](https://user-images.githubusercontent.com/19773387/95013133-7aa05900-063e-11eb-8261-07a6c5bbe5a8.png)
 
 **Command Line arguments** Adds arguments to the auto-generated command line
