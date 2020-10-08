@@ -37,7 +37,8 @@ The number of loaded mods is displayed at the bottom of the modlist
 **Profile Name** You can right click the Profile name at the bottom to display a few options such as : 
 - Open File Location : Will open the profile's location on disk
 - Delete Profile : Will (obviously) delete the profile
-If you hover on the profile name, the profile's ID is displayed
+If you hover on the profile name, the profile's ID is displayed  
+![profileName](https://user-images.githubusercontent.com/19773387/95013074-02399800-063e-11eb-9d0a-c56e1b135053.png)
 
 **Save Button** The save button will save the current settings and write the arma3 config files
 
