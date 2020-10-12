@@ -40,7 +40,7 @@ The number of loaded mods is displayed at the bottom of the modlist
 If you hover on the profile name, the profile's ID is displayed  
 ![profileName](https://user-images.githubusercontent.com/19773387/95013074-02399800-063e-11eb-9d0a-c56e1b135053.png)
 
-**Save Button** The save button will save the current settings and write the arma3 config files
+**Save Button** The save button will save the current settings and write the output of the panels into their respective arma3 config files
 
 **Launch Button** This will launch the Arma3 Server and copy the command line to clipboard. If headless clients are activated, they will be launched and their command line copied to clipboard.
 > __Note :__ The Launch Button does not update the config files so you can manually edit them if you want. You must press the Save Button to update them (Ex. when changing a mission)
