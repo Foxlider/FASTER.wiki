@@ -116,7 +116,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 
 **Kick duplicates** Kicks users with the same ID
 
-**Kick on slow Network** If enabled, players will be kicked if they trigger one of the max values in [Network Settings](https://github.com/Foxlider/FASTER/wiki/_new#network-settings). If disabled, a message will be triggered but the player won't be kicked.
+**Kick on slow Network** If enabled, players will be kicked if they trigger one of the max values in [Network Settings](https://github.com/Foxlider/FASTER/wiki/Profile-Page#network-settings). If disabled, a message will be triggered but the player won't be kicked.
 
 **Lobby Idle Timeout** Time a user is able to spend in the lobby before being kicked for inactivity
 
