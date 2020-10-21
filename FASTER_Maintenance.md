@@ -5,11 +5,11 @@ As of 1.7, there are a few options available for Maintenance.
 FASTER will be released with the `FASTER_Maintenance.exe` executable. 
 Just press the number of the menu on you keyboard to access the option
 
-1. [FASTER Settings Backup](https://github.com/Foxlider/FASTER/wiki/_new#faster-settings-backup)
-2. [Steam CMD Cleanup](https://github.com/Foxlider/FASTER/wiki/_new#steamcmd-cleanup)
-3. [Set Install Environment Variable](https://github.com/Foxlider/FASTER/wiki/_new#set-install-environment-variable)
+1. [FASTER Settings Backup](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance#faster-settings-backup)
+2. [Steam CMD Cleanup](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance#steamcmd-cleanup)
+3. [Set Install Environment Variable](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance#set-install-environment-variable)
 4. // UNUSED YET //
-5. [Migration to FASTER 1.7](https://github.com/Foxlider/FASTER/wiki/_new#migration-to-faster-17)  
+5. [Migration to FASTER 1.7](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance#migration-to-faster-17)  
 0. Quit
 
 ***
