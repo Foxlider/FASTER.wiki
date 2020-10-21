@@ -39,7 +39,7 @@ After selecting it, the Environment Variable will be set and FASTER should be in
 
 ### Migration to FASTER 1.7
 The migration process is a bit more complicated. 
-First, you will be prompted if you want to backup your settings. If yes, please refer to the [Backup Process](https://github.com/Foxlider/FASTER/wiki/_new#faster-settings-backup)
+First, you will be prompted if you want to backup your settings. If yes, please refer to the [Backup Process](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance#faster-settings-backup)
 
 After that, you will be prompted to select the FASTER version to migrate from. 
 The program will provide you with each detected version with the date of last update.
