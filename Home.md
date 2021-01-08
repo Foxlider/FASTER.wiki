@@ -19,4 +19,6 @@
 
 ### Settings
 ### About
+  
+***
 ### [FASTER Maintenance](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance)
