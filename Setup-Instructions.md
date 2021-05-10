@@ -42,10 +42,9 @@ Customize your custom difficulty options in the "Difficulty settings" to the rig
 The other settings in there depend on your preferences. Check if the mods you're running need "Filepatching" (available in "Server Advanced" drop down) or Battleeye (Server Options) enabled.
 
 4. In the "Performance" tab select the correct preset for your available upload speed. If there isn't one matching your upload speed select the closest preset that's *below* your upload speed.
-
-**DONT CHANGE ANY OTHER NETWORK SETTING**
-
+**DONT CHANGE ANY OTHER NETWORK SETTING!**
 > Ticking the "Hyper threading" checkbox is advisable, you may also add the `-limitFPS=500` to the "Command Line Arguments" field.
+5. For a complete profile setup check the [Exemplary Mission Setup](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup) page.
 
 
 
