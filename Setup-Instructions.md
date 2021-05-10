@@ -41,7 +41,7 @@ The other settings in there depend on your preferences. Check if the mods you're
 
 **DONT CHANGE ANY OTHER NETWORK SETTING**
 
-Ticking the "Hyper threading" checkbox is advisable, you may also add the `-limitFPS=500` to the "Command Line Arguments" field.
+> Ticking the "Hyper threading" checkbox is advisable, you may also add the `-limitFPS=500` to the "Command Line Arguments" field.
 
 
 
