@@ -1,3 +1,7 @@
+`as of FASTER 1.7a H3`
+
+***
+
 ### FASTER on dedicated server
 0. Make sure you have DirectX and the following packages (linked on the bottom [of this page](https://arma3.com/requirements)) installed.
 
