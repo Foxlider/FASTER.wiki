@@ -35,7 +35,7 @@ Set the Arma server install direcory to your desired location, e.g. `S:\Games\Ar
 Customize your custom difficulty options in the "Difficulty settings" to the right or use one the presets named `Recruit`, `Regular` etc.
 
 3. In the "Server" tab choose a `Server Hostname` (that's what you will see in the ingame server browser) for your server, `Password` and `Admin Password`.
-The other settings in there depend on your preferences. Check if mods you're running need "Filepatching" (available in "Server Advanced" drop down) or Battleeye (Server Options) enabled.
+The other settings in there depend on your preferences. Check if the mods you're running need "Filepatching" (available in "Server Advanced" drop down) or Battleeye (Server Options) enabled.
 
 4. In the "Performance" tab select the correct preset for your available upload speed. If there isn't one matching your upload speed select the closest preset that's *below* your upload speed.
 
