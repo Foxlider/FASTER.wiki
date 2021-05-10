@@ -6,6 +6,7 @@
 ### [Steam Mods](https://github.com/Foxlider/FASTER/wiki/Steam-Mods-page)
 ### [Local Mods](https://github.com/Foxlider/FASTER/wiki/Local-Mods-Page)
 ### [Server Status](https://github.com/Foxlider/FASTER/wiki/Server-Status-Page)
+### [Step by Step Instructions](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions)
 ***
 ## Server profiles
 
