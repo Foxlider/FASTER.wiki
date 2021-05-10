@@ -23,3 +23,4 @@
   
 ***
 ### [FASTER Maintenance](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance)
+### [Setup Instructions](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions)
