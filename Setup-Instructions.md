@@ -56,4 +56,4 @@ For this tutorial we are using `S:\Games\Arma3\FASTER_1_7aH3` (its best practice
 7. Select the !Workshop folder in your normal arma client install, for me that would be `S:\Games\Steam\steamapps\common\Arma 3\!Workshop`
 8. Now if you go to "Local Mods" main tab you'll have a list of all currently available arma mods
 9. Ignore the "Steam Mods" main tab, thats only used for dedicated server installs
-10. Under "Server Profiles" click the plus icon and create your profile, the rest is explained in # Server Profile Setup
+10. Under "Server Profiles" click the plus icon and create your profile, the rest is explained in "Server Profile Setup"
