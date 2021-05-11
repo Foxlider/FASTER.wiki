@@ -19,11 +19,11 @@ For this tutorial we are using `S:\Games\Arma3\FASTER_1_7aH3` (its best practice
 5. In the setup window set the steamCMD directory to `S:\Games\Arma3\steamcmd`
 Set the Arma server install direcory to your desired location, e.g. `S:\Games\Arma3\Server`
 
-![Initial Setup](https://github.com/MildlyInterested/Arma3-Stuff/blob/8c708aa95517418075201575efeb7b140de271ee/Player_HCs_Server_FPS_Logging/FASTER_pictures/FASTER_initial.png)
+![Initial Setup](https://github.com/MildlyInterested/Arma3-Stuff/blob/6ad9dd5adbc613ba61b830ceb2660a0e359da261/FASTER_pictures/FASTER_initial.png)
 
 6. Click Continue, you will now be on the "Steam Updater" main page. It should look like this:
 
-![Main page Steam updater](https://github.com/MildlyInterested/Arma3-Stuff/blob/a638b0c3283b3ae615a71b7c406167f34f05c323/Player_HCs_Server_FPS_Logging/FASTER_pictures/FASTER_main_updater.png)
+![Main page Steam updater](https://github.com/MildlyInterested/Arma3-Stuff/blob/6ad9dd5adbc613ba61b830ceb2660a0e359da261/FASTER_pictures/FASTER_main_updater.png)
 
 7. Click the "update" button at the bottom to download the Arma Server files (~10GB). If you wan't to play missions with the GM or S.O.G CDCL change the "Version" from `Stable` to `Creator DLC`. This will download an additional 7GB.
 
@@ -43,7 +43,7 @@ The other settings in there depend on your preferences. Check if the mods you're
 
 4. In the "Performance" tab select the correct preset for your available upload speed. If there isn't one matching your upload speed select the closest preset that's *below* your upload speed.
 **DONT CHANGE ANY OTHER NETWORK SETTING!**
-> Ticking the "Hyper threading" checkbox is advisable, you may also add the `-limitFPS=500` to the "Command Line Arguments" field.
+> **Quick Tip** Ticking the "Hyper threading" checkbox is advisable, you may also add the `-limitFPS=500` to the "Command Line Arguments" box.
 5. For a complete profile setup check the [Exemplary Mission Setup](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup) page.
 
 
