@@ -93,6 +93,12 @@ You can also add your [Steam64ID](https://steamid.io/) to the "Admin ID" box to 
 
 ![Lib perf tab](https://github.com/MildlyInterested/Arma3-Stuff/blob/78a6106a51b07c5c1cf0f73f64ea78e87cc283e7/FASTER_pictures/FASTER_Lib_PerfTab.png)
 
+#### You're done! Click the play button and enjoy!
+
+(17.) You should see three Arma windows open and loading. If someone ever asks for your server logs right click on the profile name at the bottom and select "Open File Location". The latest .rpt file is what you're looking for.
+
+![Lib rightclick](https://github.com/MildlyInterested/Arma3-Stuff/blob/111004afe0d9250199996ce82d795603b4eeb858/FASTER_pictures/FASTER_Lib_rightclick.png)
+
 
 ### Antistasi
-
+Same procedure, just different mission file. 
