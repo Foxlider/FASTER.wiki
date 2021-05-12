@@ -75,8 +75,23 @@ class Missions
 
 #### Hostname & Server config
 
-14. 
+14. Choose your server name, password (if any) and admin password (strongly suggested). Basically copy all settings seen in the picture below. If you're on a home connection you can tick "UPNP" to enable automatic port forwarding.
 
+You can also add your [Steam64ID](https://steamid.io/) to the "Admin ID" box to save yourself the hassle of typing in the "Adminpassword", simply doing "#login" is enough then.
+
+> **Quick Tip:** to login as admin type "#login adminpassword" in chat, for a list of available admin commands see the [BI wiki](https://community.bistudio.com/wiki/Multiplayer_Server_Commands)
+
+![Lib server](https://github.com/MildlyInterested/Arma3-Stuff/blob/c682e41e1d0b17357842365bb17e2a012d4593d6/FASTER_pictures/FASTER_Lib_ServerTab.png)
+
+#### Network config & Command Line arguments
+
+> Quick Disclaimer: these settings should work with a normal 34 player Server. Anything more and you really shouldn't be looking at this guide to get network configs. 
+
+15. Select the correct "load Performance Preset" for your bandwidth (**UPLOAD**). If there is no preset for your bandwidth select the next lowest one.
+
+16. Tick the "enable Hyper Threading" checkbox and add `-limitFPS=500` to "Command Line Arguments"
+
+![Lib perf tab](https://github.com/MildlyInterested/Arma3-Stuff/blob/78a6106a51b07c5c1cf0f73f64ea78e87cc283e7/FASTER_pictures/FASTER_Lib_PerfTab.png)
 
 
 ### Antistasi
