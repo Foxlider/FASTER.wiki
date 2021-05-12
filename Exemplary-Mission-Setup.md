@@ -1,4 +1,5 @@
 ### Liberation
+>**Quick Tip:** Like with every software, remember to click save after every few step or so. (if you don't know what the save symbol is.... god are you young)
 #### Basics
 
 1. Get the PBO from the [github releases](https://github.com/KillahPotatoes/KP-Liberation/releases/tag/v0.96.7a) tab. 
@@ -36,8 +37,45 @@ Go to the "Steam Mods" Main page and click the page symbol to import the HTML pr
 
 #### Mission rotation & Server difficulty
 
+10. Comparing the suggested difficulty settings from liberation (mentioned [here](https://github.com/KillahPotatoes/KP-Liberation#recommended-difficulty-settings)) we select configure our difficulty.
+
+> **Quick Tip:** Too see what the 0,1 and 2 mean check the official BI wiki [here](https://community.bistudio.com/wiki/server.armaprofile))
+
+11. Click on "Mission selector override" and paste the Mission rotation from the Liberation github into it 
+```
+forcedDifficulty = "custom";
+
+class Missions
+{
+    class kp_liberation
+    {
+        template = "kp_liberation.Altis";
+        difficulty = "custom";
+    };
+};
+```
+
+12. Change the part after `template =` to match your missions file name. So if your mission name is `Mildlysawesome_kp_liberation.Chernarus` you would change the mission selection to:
+```
+forcedDifficulty = "custom";
+
+class Missions
+{
+    class kp_liberation
+    {
+        template = "Mildlysawesome_kp_liberation.Chernarus";
+        difficulty = "custom";
+    };
+};
+```
+
+13. Liberation is a persistent mission meaning you want to keep the mission loaded even after everyone disconnects. For that you have to tick the check boxes "Persistant Battlefield" and "AutoInit".
+
 ![Lib Missions Tab](https://github.com/MildlyInterested/Arma3-Stuff/blob/08a287c7c12180cd4f5a1001aa482216835391af/FASTER_pictures/FASTER_Lib_MissionTab.png)
 
+#### Hostname & Server config
+
+14. 
 
 
 
