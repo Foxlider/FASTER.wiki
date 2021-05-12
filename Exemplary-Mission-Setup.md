@@ -36,7 +36,7 @@ Go to the "Steam Mods" Main page and click the page symbol to import the HTML pr
 
 #### Mission rotation & Server difficulty
 
-![Lib Missions Tab](https://github.com/MildlyInterested/Arma3-Stuff/blob/79c0fc260e64d51cbc32d6d347cee5e32d170a58/FASTER_pictures/FASTER_Lib_MissionTab.png)
+![Lib Missions Tab](https://github.com/MildlyInterested/Arma3-Stuff/blob/7a0f11e3568a1428791f723937dfcddcfda85eb6/FASTER_pictures/FASTER_Lib_MissionTab.png)
 
 
 
