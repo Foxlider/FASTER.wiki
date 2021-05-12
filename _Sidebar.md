@@ -16,5 +16,6 @@
 ## Other
 
 ### [Setup Instructions](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions)
+#### - [Exemplary Mission Setup](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
 ### Settings
 ### About
