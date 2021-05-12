@@ -7,9 +7,9 @@
 
 1. Download FASTER and steamCMD
 
-2. Unzip steamcmd and move it to your desired location. This folder is where your steam mods are being saved so make sure you have enough space!
+2. Unzip steamcmd and move it to your desired location. For this tutorial we are using `S:\Games\Arma3\steamcmd`
 
-For this tutorial we are using `S:\Games\Arma3\steamcmd`
+> **Quick Tip:** This folder is where your steam mods are being saved so make sure you have enough space!
 
 3. Unzip the FASTER release.zip and move it to your desired location. 
 For this tutorial we are using `S:\Games\Arma3\FASTER_1_7aH3` (its best practice to not have `.` or `spaces` in your file path)
