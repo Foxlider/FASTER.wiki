@@ -59,6 +59,7 @@ For this tutorial we are using `S:\Games\Arma3\FASTER_1_7aH3` (its best practice
 5. On the Steam updater main page click the "update" button, it'll download about 10GB
 6. On the main page go to "Settings" (bottom left), "Folders to search for local mods" and click the plus icon.
 7. Select the !Workshop folder in your normal arma client install, for me that would be `S:\Games\Steam\steamapps\common\Arma 3\!Workshop`
+> **Quick Tip** the `!Workshop` folder is hidden by default, make sure your explorer is showing you hidden folders.
 8. Now if you go to "Local Mods" main tab you'll have a list of all currently available arma mods
 9. Ignore the "Steam Mods" main tab, thats only used for dedicated server installs
 10. Under "Server Profiles" click the plus icon and create your profile, the rest is explained in "Server Profile Setup"
