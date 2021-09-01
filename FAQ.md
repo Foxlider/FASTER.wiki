@@ -1,4 +1,15 @@
 ```as of 1.7a H5```
+1. [I clicked launch for the first time and nothing happens.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-clicked-launch-for-the-first-time-and-nothing-happens)
+2. [Do my mods go into the server or client column?](https://github.com/Foxlider/FASTER/wiki/FAQ#should-i-tick-my-mods-in-the-server-client-or-headless-column)
+3. [How do I become server admin?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-become-server-admin)
+4. [Mod download timeout?](https://github.com/Foxlider/FASTER/wiki/FAQ#my-mod-downloads-keep-timing-out)
+5. [How do I backup FASTER?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-backup-my-faster-data)
+6. [I added my steam ID but I'm not admin!](https://github.com/Foxlider/FASTER/wiki/FAQ#i-addded-my-steam64id-to-the-admin-ids-but-im-not-admin)
+7. [Signature Mismatch while joining server!](https://github.com/Foxlider/FASTER/wiki/FAQ#signature-mismatch-while-joining-server)
+8. [Weird server name.](https://github.com/Foxlider/FASTER/wiki/FAQ#why-is-my-server-name-called-random-long-string)
+9. [Show launch parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#show-launch-parameters)
+10. [Can't edit mission parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-cant-edit-the-missions-parameters-in-the-role-selection-screen)
+11. [Where are my server logs?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-find-my-server-logs)
 
 ### I clicked launch for the first time and nothing happens.
 Go install DirectX and any other missing drivers. See Step by Step instructions for specifics.
