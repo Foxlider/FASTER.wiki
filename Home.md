@@ -1,5 +1,7 @@
 # Welcome to the FASTER wiki!
 
+## [FAQ](https://github.com/Foxlider/FASTER/wiki/FAQ)
+
 ## Main
 
 ### [Steam Updater](https://github.com/Foxlider/FASTER/wiki/Steam-Updater-Page)
