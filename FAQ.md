@@ -19,7 +19,7 @@ Go install DirectX and any other missing drivers. See Step by Step instructions 
 
 ### How do I become server admin?
 Connect to server and type `#login adminpassword` in chat.
-#### My mod downloads keep timing out!
+### My mod downloads keep timing out!
 For known big ones you should click "update" on them indiviually. It times out roughly every 1GB of data so just keep clicking that update button.
 
 ### How do I backup my FASTER data?
