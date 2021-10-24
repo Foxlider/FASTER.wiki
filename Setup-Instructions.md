@@ -5,6 +5,8 @@
 ### FASTER on dedicated server
 0. Make sure you have DirectX and the following packages (linked on the bottom [of this page](https://arma3.com/requirements)) installed.
 
+> **Note:** If you double click the `arma3server_x64.exe` and it boots up fine you have everything installed, if it throws an error you don't.
+
 1. Download FASTER and steamCMD
 
 2. Unzip steamcmd and move it to your desired location. For this tutorial we are using `S:\Games\Arma3\steamcmd`
