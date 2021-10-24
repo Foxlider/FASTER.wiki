@@ -37,7 +37,7 @@ Go to the "Steam Mods" Main page and click the page symbol to import the HTML pr
 
 #### Mission rotation & Server difficulty
 
-10. Comparing the suggested difficulty settings from liberation (mentioned [here](https://github.com/KillahPotatoes/KP-Liberation#recommended-difficulty-settings)) we select configure our difficulty.
+10. Comparing the suggested difficulty settings from liberation (mentioned [here](https://github.com/KillahPotatoes/KP-Liberation#recommended-difficulty-settings)) we configure our difficulty.
 
 > **Quick Tip:** Too see what the 0,1 and 2 mean check the official BI wiki [here](https://community.bistudio.com/wiki/server.armaprofile))
 
