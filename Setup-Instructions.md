@@ -29,9 +29,6 @@ Set the Arma server install direcory to your desired location, e.g. `S:\Games\Ar
 
 7. Click the "update" button at the bottom to download the Arma Server files (~10GB). If you wan't to play missions with the GM or S.O.G CDCL change the "Version" from `Stable` to `Creator DLC`. This will download an additional 7GB.
 
-> **Quick Tip** Loading the latest CDLC (S.O.G) requires you to put `-mod=vn;` into the "Command Line Arguments" located in the "Performance" tab, the other DLCs can be selected in the "Profile" Tab.
-
-
 ### Server Profile Setup
 1. Create a new Server Profile, each Profile will be its own server with own settings, modset and ports.
 
