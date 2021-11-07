@@ -50,6 +50,8 @@ The other settings in there depend on your preferences. Check if the mods you're
 
 
 ### FASTER on client pc (if you really want to...)
+> **Warning** If you use your client Arma install NEVER let steamcmd validate your server files, 
+it will overwrite your full arma install (40GB) with the server install (8GB).
 1. Download FASTER and steamCMD
 2. unzip steamcmd, put it somewhere logical like `S:\Games\Arma3\steamcmd`
 3. Unzip the FASTER release.zip and move it to your desired location. 
