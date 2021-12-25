@@ -1,0 +1,1 @@
+This page replaces the Steam Mods and Local Mods page since 1.8
