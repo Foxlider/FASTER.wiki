@@ -1,3 +1,5 @@
+⚠️ DEPRECATED SINCE 1.8 ⚠️ 
+
 ![Page](https://user-images.githubusercontent.com/19773387/95012867-4cba1500-063c-11eb-8f1a-58f13880b31b.png)
 
 ### Top panel
