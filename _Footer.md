@@ -1,1 +1,1 @@
-> This wiki is up to date for FASTER v1.7a
+> This wiki is up to date for FASTER v1.8b
