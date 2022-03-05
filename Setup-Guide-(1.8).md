@@ -42,7 +42,9 @@
 
 **DO NOT TICK MODS IN THE `SERVER` COLUMN**
 
-Once you're more familiar with server setups you can wander into the world of server mods. The `CLIENT` column relates to the `-mod=` launch parameter while the `SERVER` column relates to the `-servermod=` launch paramters.
+The `CLIENT` column relates to the `-mod=` launch parameter while the `SERVER` column relates to the `-servermod=` launch paramters.
+
+Once you're more familiar with server setups you can wander into the world of server mods.
 
 ![image](https://user-images.githubusercontent.com/57712666/156881365-df54823d-c67e-4009-969b-cadaff19715f.png)
 
