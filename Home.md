@@ -1,6 +1,7 @@
 # Welcome to the FASTER wiki!
 
-## [FAQ](https://github.com/Foxlider/FASTER/wiki/FAQ)
+### [FAQ](https://github.com/Foxlider/FASTER/wiki/FAQ)
+### [Setup Guide](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(1.8))
 
 ## Main
 
@@ -10,8 +11,6 @@
 ### [Steam Mods](https://github.com/Foxlider/FASTER/wiki/Steam-Mods-page)
 ### [Local Mods](https://github.com/Foxlider/FASTER/wiki/Local-Mods-Page)
 ### [Server Status](https://github.com/Foxlider/FASTER/wiki/Server-Status-Page)
-### [Step by Step Instructions](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions)
-#### - [Exemplary Mission Setup](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
 ***
 ## Server profiles
 
