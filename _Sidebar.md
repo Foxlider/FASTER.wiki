@@ -1,6 +1,7 @@
 ## Main
 
 ### [FAQ](https://github.com/Foxlider/FASTER/wiki#faq)
+### [Setup Guide](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(1.8))
 ### [Steam Updater](https://github.com/Foxlider/FASTER/wiki/Steam-Updater-Page)
 ### [Arma Mods](https://github.com/Foxlider/FASTER/wiki/Arma-Mods)
 ### [Deployment](https://github.com/Foxlider/FASTER/wiki/Deployment-Page)
@@ -21,5 +22,3 @@
 ### [Setup Guide](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(1.8))
 ### [Setup Guide (outdated)](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions(1.7))
 ### [Persistent Mission Guide](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
-### Settings
-### About
