@@ -36,17 +36,23 @@
 ![image](https://user-images.githubusercontent.com/57712666/156881130-3be5ef3f-4bba-45b8-8d11-6f063137175f.png)
 
 # Creating Server Profile
-12. You can create an unlimited amount of Server Profiles, each of them can run an arma server. If you are running multiple make sure they use different ports. (Profile 1 `2302`, Profile 2 `2312`, etc.)
+12. You can create an unlimited amount of Server Profiles, each of them can run an arma server. If you are running multiple make sure they use different ports. (e.g. Profile 1 `2302`, Profile 2 `2312`, etc.)
 
 13. Select your mods in the `CLIENT` Column, the `HEADLESS` column should mirror the `CLIENT` column, right click on the column header to copy it. 
 
 **DO NOT TICK MODS IN THE `SERVER` COLUMN**
 
-The `CLIENT` column relates to the `-mod=` launch parameter while the `SERVER` column relates to the `-servermod=` launch paramters.
-
-Once you're more familiar with server setups you can wander into the world of server mods.
+> The `CLIENT` column relates to the `-mod=` launch parameter while the `SERVER` column relates to the `-servermod=` launch paramter.
+> Once you're more familiar with server setups you can wander into the world of server mods.
 
 ![image](https://user-images.githubusercontent.com/57712666/156881365-df54823d-c67e-4009-969b-cadaff19715f.png)
+
+> FASTER 1.8 gives you the option of creating multiple arma server directories, enabling you to have different key folders to host multiple servers while having verification enabled AND having different modsets. Do NOT concern yourself with that if you're just starting with arma servers. If you wish to use different server directories select a second directory in the `Updater` page, download it, and choose that in in your profile in the `Server File` setting. Don't forget to deploy your mods to that second directory aswell.
+
+# (Persistent) Mission Setup
+> If you get a "Mod not found" error make sure you deployed all your mods in the `Deployment` page.
+
+Read [this](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup/_edit)
 
 
 
