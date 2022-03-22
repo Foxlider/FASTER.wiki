@@ -52,7 +52,7 @@
 # (Persistent) Mission Setup
 > If you get a "Mod not found" error make sure you deployed all your mods in the `Deployment` page.
 
-Read [this](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup/_edit)
+Read [this](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
 
 
 
