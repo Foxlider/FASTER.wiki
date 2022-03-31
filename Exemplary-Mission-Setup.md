@@ -25,6 +25,8 @@ Go to the "Steam Mods" Main page and click the page symbol to import the HTML pr
 
 6. Back to your Liberation Server Profile. Click the "Load from File" button and import your HTML preset from before. This will select the correct mods to be loaded. You will see checkboxes being ticked in the "CLIENT" mod column. 
 
+>If you want to use key verification click the "Copy Mods Keys" button after you have imported your HTML preset.
+
 ![Liberation Profile page](https://github.com/MildlyInterested/Arma3-Stuff/blob/main/FASTER_pictures/FASTER_Lib_Profile.png)
 
 7. Ignore the "SERVER" mods column unless you know what you're doing (which, face it, you don't if you're reading this). **All mods should be ticked in the CLIENT column.**
@@ -76,6 +78,8 @@ class Missions
 #### Hostname & Server config
 
 14. Choose your server name, password (if any) and admin password (strongly suggested). Basically copy all settings seen in the picture below. If you're on a home connection you can tick "UPNP" to enable automatic port forwarding.
+
+> Change "Verify Signatures" to "Activated" if you copied mod keys earlier.
 
 You can also add your [Steam64ID](https://steamid.io/) to the "Admin ID" box to save yourself the hassle of typing in the "Adminpassword", simply doing "#login" is enough then.
 
