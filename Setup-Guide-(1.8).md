@@ -1,5 +1,5 @@
 # Prerequisites
-1. Download the latest FASTER Release from [this](https://install.appcenter.ms/users/keelah/apps/faster-1/distribution_groups/public/releases/6) link.
+1. Download the latest FASTER Release from [this](https://github.com/Foxlider/FASTER/releases/tag/1.8d_113) link.
 2. Install the following packages:
    - [DirectX9](https://www.microsoft.com/en-us/download/details.aspx?id=8109) (yes, for real)
    - [VC Redist 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
