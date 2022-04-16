@@ -21,6 +21,8 @@
 
 6. Select which CDLCs you want, enable `Profilling` Branch (its free FPS!) and then click `Update`. It will ask for your 2FA Code and then start the download.
 
+> Steam/Bohemia changed some IDs again so for Profilling to work you need for FIRST download the normal branch, then select Profilling and click udpate again.
+
 ![image](https://user-images.githubusercontent.com/57712666/156880388-607c984f-7c76-401b-93d8-35288e1d15b9.png)
 
 # Mod Download & Deployment
