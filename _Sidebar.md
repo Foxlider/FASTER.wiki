@@ -22,3 +22,4 @@
 ### [Setup Guide](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(1.8))
 ### [Setup Guide (outdated)](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions(1.7))
 ### [Persistent Mission Guide](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
+### [Setup .bat File for Autostart](https://github.com/Foxlider/FASTER/wiki/Start-the-server-on-bootup-via-bat-file)
