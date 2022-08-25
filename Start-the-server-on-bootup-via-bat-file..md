@@ -33,6 +33,7 @@ start D:\A3\A3_Server\arma3serverprofiling_x64.exe -port=2402 "-config=D:\A3\A3_
 The easiest way is to put prevoius made .bat file in your autostart / autorun folder that gets executed everytime, your windows maschine is booting.
 
 You'll be able to find the folder here:
+
 `C:\Users\USERNAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
 
 Alternative you can use the Windows Task Scheduler to start the .bat at given conditions.
