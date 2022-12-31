@@ -1,5 +1,3 @@
-# What are Headless clients and how to use them with faster?
-
 ## What are Headless Clients?
 
 A HC is a way to load off AI Decision Making, Pathfinding, Line-Of-Sight Checks etc away from the "main server" by handing over control of a set of placed AI to a special "dedicated client" that also connects to the server.
