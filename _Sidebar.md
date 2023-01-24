@@ -1,6 +1,6 @@
 ## Main
 
-### [FAQ](https://github.com/Foxlider/FASTER/wiki#faq)
+### [FAQ](https://github.com/Foxlider/FASTER/wiki/FAQ)
 ### [Setup Guide](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(1.8))
 ### [Steam Updater](https://github.com/Foxlider/FASTER/wiki/Steam-Updater-Page)
 ### [Arma Mods](https://github.com/Foxlider/FASTER/wiki/Arma-Mods)
