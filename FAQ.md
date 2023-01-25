@@ -29,7 +29,8 @@ It's stored in `C:\Users\USERNAME\AppData\Local\FoxliCorp`.
 You still need to type `#login` in chat.
 
 ### Signature Mismatch while joining server!
-Either set "Verify Signatures" to `disabled` (can be found in the Server tab under "SERVER ADVANCED") or click `Copy Mod Keys` ion the Profile tab. 
+Either set "Verify Signatures" to `disabled` (can be found in the Server tab under "SERVER ADVANCED") or click `Copy Mod Keys` ion the Profile tab. Some mods provide correct incorrect and/or outdated `bikey` files or none at all. In that Case you can fix it with `Bisign2Bikey` yourself: https://github.com/wrdg/Bisign2Bikey
+Keep in mind to copy the newly created bikey file to the servers `keys` folder or create a `keys` folder inside the mod. Then FASTERs `Copy Mod Keys` function works as well.
 
 ### Why is my server name called `random long string`?
 By design and can't be changed. Yes, really.
