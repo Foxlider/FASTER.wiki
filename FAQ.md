@@ -33,8 +33,8 @@ Either set "Verify Signatures" to `disabled` (can be found in the Server tab und
 
 Keep in mind to copy the newly created bikey file to the servers `keys` folder or create a `keys` folder inside the mod. Then FASTERs `Copy Mod Keys` function works as well.
 
-### Why is my server name called `random long string`?
-By design and can't be changed. Yes, really.
+### Why is my folder name called `random long string`?
+By design and can't be changed. Yes, really. This doesn't affect how the server is named as this is set in the server config.
 
 ### Show launch parameters?
 Once you click launch they will be copied to your clipboard. If you have HCs enabled it'll be their launch parameters so turn them off momentarily.
