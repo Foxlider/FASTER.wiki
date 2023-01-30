@@ -14,7 +14,8 @@ Most missions like Antistasi, Hearts and Minds, will come with HC slots already 
 
 ## How to set up Faster
 
-1. ServerProfile->Profile->Mods
+### 1. ServerProfile->Profile->Mods
+
 The HC needs to load the same mods like any player client would, but there are a few exceptions:
 
 For example, User Interface Mods, Sound Mods, etc like JSRS or DUI/ShackTac Hud, can be neglected by the headless client - its not needed to calculate AI behavior.
@@ -23,7 +24,7 @@ Rule of thumb: whatever you can run as an optional mod can be ignored. If in dou
 
 ![](https://cdn.discordapp.com/attachments/602087451279884298/1058834096941445140/mstsc_PTOdSxaX4B.png)
 
-2. ServerProfile-> Server-> Headless Clients
+### 2. ServerProfile-> Server-> Headless Clients
 
 Turn them on, Headless IP should default to 127.0.0.1 if they run on the same mashine. (ideal case, avoid network delay!)
 Select Number of HCs.
