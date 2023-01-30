@@ -1,26 +1,29 @@
 ## What are Headless Clients?
 
-A HC is a way to load off AI Decision Making, Pathfinding, Line-Of-Sight Checks etc away from the "main server" by handing over control of a set of placed AI to a special "dedicated client" that also connects to the server.
+Headless Clients are ArmA's way to implement Multicore/Multi-Threading Support.
 
-Ideally runs on the same mashine as the server to avoid any network delay. Its basically ArmA's way of Multi-Threading.
+Using Headless Clients is the tool to offload AI Calculations, which could otherwise overload the dedicated server itself to another process, the "dedicatd client" and therefore, use a seperate CPU Core instead.
+
+Ideally runs on the same mashine as the server to avoid any latency.
 
 ![](https://cdn.discordapp.com/attachments/602087451279884298/1058834047318630451/mstsc_bDNnKNGCKI.png)
 
 ## Mission Requirement
 The mission needs to have a Headless Client Module present. Without it, the client cannot connect and wont do anything.
-Most missions like Antistasi, Hearts and Minds, will come with HC slots already.
+Most missions like Antistasi, Hearts and Minds, will come with HC slots already built-in.
 
 ## How to set up Faster
 
-1. ServerProfile/Profile/Mods
-The HC needs to load the same mods like any player client would, but there are a few exceptions.
-For example, User Interface Mods, Sound Mods, etc like JSRS or DUI/ShackTac Hud, can be neglected by the headless client.
+1. ServerProfile->Profile->Mods
+The HC needs to load the same mods like any player client would, but there are a few exceptions:
 
-![](https://cdn.discordapp.com/attachments/602087451279884298/1058834096941445140/mstsc_PTOdSxaX4B.png)
+For example, User Interface Mods, Sound Mods, etc like JSRS or DUI/ShackTac Hud, can be neglected by the headless client - its not needed to calculate AI behavior.
 
 Rule of thumb: whatever you can run as an optional mod can be ignored. If in doubt, just load it on the hc as well.
 
-2. ServerProfile/Server/Headless Clients
+![](https://cdn.discordapp.com/attachments/602087451279884298/1058834096941445140/mstsc_PTOdSxaX4B.png)
+
+2. ServerProfile-> Server-> Headless Clients
 
 Turn them on, Headless IP should default to 127.0.0.1 if they run on the same mashine. (ideal case, avoid network delay!)
 Select Number of HCs.
