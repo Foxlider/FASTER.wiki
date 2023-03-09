@@ -2,7 +2,7 @@
 1. Download the latest FASTER Release from [this](https://github.com/Foxlider/FASTER/releases) link.
 2. Install the following packages:
    - [DirectX9](https://www.microsoft.com/en-us/download/details.aspx?id=35) (yes, for real)
-   - [DirectX9 Alterative](https://www.microsoft.com/en-us/download/details.aspx?id=8109)
+   - [DirectX9 Alternative](https://www.microsoft.com/en-us/download/details.aspx?id=8109)
    - [VC Redist 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 3. Place your FASTER.exe whereever you please.
 
