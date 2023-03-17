@@ -10,6 +10,7 @@
 9. [Show launch parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#show-launch-parameters)
 10. [Can't edit mission parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-cant-edit-the-missions-parameters-in-the-role-selection-screen)
 11. [Where are my server logs?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-find-my-server-logs)
+12. [Mod download incomplete/missing addons.]
 
 ### I clicked launch for the first time and nothing happens.
 Go install DirectX and any other missing drivers. See Step by Step instructions for specifics.
@@ -45,7 +46,9 @@ Either untick the `AutoInit` checkbox in the "Missions" tab or restart the missi
 ### How do I find my server logs?
 Rightclick on the profile name which is in the bottom center (not the list on the left). The latest .rpt file in there is your server log.
 
-### 
+### FASTER says my mods are up to date but the folder is empty/server complains about missing addons!
+You will have to force download the mods again by clicking on each mods "Update" button **individually**.
+There's also this way but you might break your FASTER config...
 
 
 
