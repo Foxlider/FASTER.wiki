@@ -47,8 +47,8 @@ Either untick the `AutoInit` checkbox in the "Missions" tab or restart the missi
 Rightclick on the profile name which is in the bottom center (not the list on the left). The latest .rpt file in there is your server log.
 
 ### FASTER says my mods are up to date but the folder is empty/server complains about missing addons!
-You will have to force download the mods again by clicking on each mods "Update" button **individually**.
-There's also this way but you might break your FASTER config...
+You will have to force download the mods again by clicking on each mods "Update" button **individually**.  
+There's also this way but you might break your FASTER config...  
 
 
 
