@@ -10,7 +10,7 @@
 9. [Show launch parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#show-launch-parameters)
 10. [Can't edit mission parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-cant-edit-the-missions-parameters-in-the-role-selection-screen)
 11. [Where are my server logs?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-find-my-server-logs)
-12. [Mod download incomplete/missing addons.]
+12. [Mod download incomplete/missing addons.](https://github.com/Foxlider/FASTER/wiki/FAQ#faster-says-my-mods-are-up-to-date-but-the-folder-is-emptyserver-complains-about-missing-addons)
 
 ### I clicked launch for the first time and nothing happens.
 Go install DirectX and any other missing drivers. See Step by Step instructions for specifics.
