@@ -48,7 +48,7 @@ Rightclick on the profile name which is in the bottom center (not the list on th
 
 ### FASTER says my mods are up to date but the folder is empty/server complains about missing addons!
 You will have to force download the mods again by clicking on each mods "Update" button **individually**.  
-There's also this way but you might break your FASTER config...  
+There's also [this way](https://github.com/Foxlider/FASTER/wiki/Force-Recheck-of-all-mods) but you might break your FASTER config...  
 
 
 
