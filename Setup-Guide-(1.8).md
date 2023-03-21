@@ -20,6 +20,8 @@
 
 5. You'll be greeted by the `Updater` Page.
 
+# For Profiling branch to work you must FIRST download the main branch, click `Update` and THEN switch to profiling and update again.
+
 6. Select which CDLCs you want, enable `Profilling` Branch (its free FPS!) and then click `Update`. It will ask for your 2FA Code and then start the download.
 
 > **READ THIS WARNING** For Profiling branch to work you must FIRST download the main branch, click `Update` and THEN switch to profiling and update again.
