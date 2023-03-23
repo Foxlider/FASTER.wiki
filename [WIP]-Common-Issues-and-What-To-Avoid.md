@@ -25,4 +25,16 @@ Here, Faster will store Mods which are managed by itself via the `Faster/Mods Ta
 #### **Local Mods**
 > `D:\A3\A3_ModsLocal\`
 
-This should be the folder you, as the server admin, are managing any local mods by yourself. You can add mods from this folder as `Local Mods` but those will not be updated by faster etc.
+This (optional Folder) should be place where you, as the server admin, can manage any local mods by yourself. You can add mods from this folder as `Local Mods` but those will not be updated by faster.
+
+
+## 2. Here is another Thing you should not do
+### Why
+
+### Do this instead.
+
+
+## 3. Here is another Thing you should not do
+### Why
+
+### Do this instead.
