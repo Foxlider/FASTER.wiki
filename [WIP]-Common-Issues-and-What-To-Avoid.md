@@ -10,10 +10,12 @@ To Deploy Mods with Faster, it creates a SymLink Folder inside the Arma3Server R
 
 ### Example
 
-**Arma Install Directory** - Here
+#### **Arma Install Directory**
 > `D:\Server_A3\Server\`
 
-**Mod Staging Directory** - Here, **Faster** will store Mods which are managed by itself via the `Faster/Mods Tab`, added via Steam Workshop ID / `preset.html`
+**Mod Staging Directory**
 > `D:\Server_A3\ModStaging\`
+
+Here, Faster will store Mods which are managed by itself via the `Faster/Mods Tab`, added via `Steam Workshop ID` or `preset.html`.
 Manually create a seperate Folder where you can manage your Local Mods
 > `D:\Server_A3\ModStagingLocal\`
