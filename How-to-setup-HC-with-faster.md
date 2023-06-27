@@ -26,6 +26,9 @@ Rule of thumb: whatever you can run as an optional mod can be ignored. If in dou
 
 ### 2. ServerProfile-> Server-> Headless Clients
 
+![grafik](https://github.com/Foxlider/FASTER/assets/56258612/9dec609c-a6e8-42e1-8e39-6b0097b91c58)
+
+
 Turn them on, Headless IP should default to 127.0.0.1 if they run on the same mashine. (ideal case, avoid network delay!)
 Select Number of HCs.
 Save Profile, Run, Done.
