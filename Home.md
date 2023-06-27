@@ -25,6 +25,6 @@
 
 ### Settings
 ### About
-  
+#### - [What is FAST, FAST2, FASTER and KAST?](https://github.com/Foxlider/FASTER/wiki/What-is-FAST,-FAST2,-FASTER-and-KAST%3F)
 ***
 ### [FASTER Maintenance](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance)
