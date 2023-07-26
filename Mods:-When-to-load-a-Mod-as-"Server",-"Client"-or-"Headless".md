@@ -1,0 +1,48 @@
+
+# Mods: When to load a Mod as "Server", "Client" or "Headless"
+
+![grafik](https://github.com/Foxlider/FASTER/assets/56258612/766822d9-a48e-4893-9ee0-db2c48790b4d)
+
+
+After you deployed the mods you have to select which mods are to be loaded for the server profile.
+Here you have to decide if you want load the mods as "server", "Client" or "Headless", but what does this actually mean?
+
+The short awnser is:
+You only need to select the mods in the client collumn as client means "Load the mod on both, the Server and  the Client", if you plan to use a headless client, you can simply copy the mods from client to headless.
+
+![grafik](https://github.com/Foxlider/FASTER/assets/56258612/c315fc43-9d6c-4fd3-8f00-d6d6cdc750e1)
+
+The Long Awnser:
+
+### Client
+
+When a mod is selected in the ´Client` collumn, it means it will be loaded on **both, the server and the clients**.
+
+This is the most common, default case. 
+
+For example, if you want to load a mission that uses certain units, vehicles etc, you need to have those assets available on the server and on the client. Same goes for mods like ACE, TFAR and most other mods.
+
+### Server
+
+When a mod is selected in the `Server` collumn, it will be loaded **only on the server**.
+
+Examples usually are mods that are focused heavily on scripts that only run on the server, but will never be executed on the client.
+
+Examples for these are: Simple Craters, Advanced Towing, Advanced Sling Loading, or other mods that might affect AI behavior.
+
+The simple rule of thumb here: 
+Unless you really know what you're doing, for example due to the mod description or other indicators, you will not need to load a mod as a "Server Only" Mod.
+
+
+### Headless
+
+Headless Clients are the arma-way of multi-threading for servers.
+A headless client will offload AI Calculations like Line of Sight, path finding etc. off to another process, allowing it to be calculated on another cpu core, to do that, it needs access to all the regular mods like the client and server does.
+
+There are a few mods that can be omitted, like HUD- or sound- mods. 
+Examples here are: ShackTac Hud, DUI, JSRS, ...
+
+
+
+
+###
