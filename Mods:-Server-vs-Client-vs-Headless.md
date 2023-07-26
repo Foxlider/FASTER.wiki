@@ -5,11 +5,12 @@
 
 
 After you deployed the mods you have to select which mods are to be loaded for the server profile.
-Here you have to decide if you want load the mods as "server", "Client" or "Headless", but what does this actually mean?
+Here you have to decide if you want load the mods as `SERVER`, `CLIENT` or `Headless`, but what does this actually mean?
 
 ## The short awnser is:
 
-You only need to select the mods in the client collumn as client means "Load the mod on both, the Server and  the Client", if you plan to use a headless client, you can simply copy the mods from client to headless.
+In 95% of cases, you only need to select the desired mods in the `CLIENT` collumn which stands for "load the mod on both, the Server and clients".
+If you plan to use a headless client, you can simply copy the mods from client to headless.
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/c315fc43-9d6c-4fd3-8f00-d6d6cdc750e1)
 
@@ -17,11 +18,14 @@ You only need to select the mods in the client collumn as client means "Load the
 
 ### Client
 
-When a mod is selected in the ´Client` collumn, it means it will be loaded on **both, the server and the clients**.
-
 This is the most common, default case. 
 
+When a mod is selected in the ´Client` collumn, it means it will be loaded on **both, the server and the clients**.
+
 For example, if you want to load a mission that uses certain units, vehicles etc, you need to have those assets available on the server and on the client. Same goes for mods like ACE, TFAR and most other mods.
+
+If Key Verification is enabled, these mods will be required to load via the launcher.
+(as long they have a biskey file and you didnt forget to copy the keys).
 
 ### Server
 
