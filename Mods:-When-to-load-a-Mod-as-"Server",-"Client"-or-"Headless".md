@@ -7,13 +7,13 @@
 After you deployed the mods you have to select which mods are to be loaded for the server profile.
 Here you have to decide if you want load the mods as "server", "Client" or "Headless", but what does this actually mean?
 
-**The short awnser is:**
+##**The short awnser is:**
 
 You only need to select the mods in the client collumn as client means "Load the mod on both, the Server and  the Client", if you plan to use a headless client, you can simply copy the mods from client to headless.
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/c315fc43-9d6c-4fd3-8f00-d6d6cdc750e1)
 
-**The Long Awnser:** It Depends...
+##**The Long Awnser:** It Depends...
 
 ### Client
 
