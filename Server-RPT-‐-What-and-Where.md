@@ -10,4 +10,6 @@ https://community.bistudio.com/wiki/Crash_Files
 
 Pretty simple - select your server Profile, Select the Profile TAB and in the bottom right, where you can read the name of your profile, right click.
 
+The latest .rpt file in there is your server log.
+
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/dc55289b-35aa-4534-a71a-40c9b773b641)
