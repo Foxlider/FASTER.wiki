@@ -37,6 +37,8 @@ Keep in mind to copy the newly created bikey file to the servers `keys` folder o
 ### Why is my folder name called `random long string`?
 By design and can't be changed. Yes, really. This doesn't affect how the server is named as this is set in the server config.
 
+Why tho? - Because ArmA can have a severe hissy-fit if it encounteres 2 profiles with the exact same name. To avoid this, a really long and random string is being used every time a faster-serverProfile is created to identify it.
+
 ### Show launch parameters?
 Once you click launch they will be copied to your clipboard. If you have HCs enabled it'll be their launch parameters so turn them off momentarily.
 
