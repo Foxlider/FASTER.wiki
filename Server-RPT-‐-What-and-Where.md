@@ -19,3 +19,7 @@ The latest .rpt file in there is your server log.
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/b3a162ae-48b9-415d-bc2f-0bbefcf2a847)
 
+# Cant find the .rpt or its basically empty?
+
+make sure to **not** run your server with `-noLogs`
+
