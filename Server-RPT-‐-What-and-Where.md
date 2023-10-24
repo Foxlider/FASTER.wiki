@@ -17,3 +17,5 @@ This will open the "Faster-ServerProfile"s "Arma Profile" folder.
 In here, you want to search for your most recent .rpt File.
 The latest .rpt file in there is your server log.
 
+![grafik](https://github.com/Foxlider/FASTER/assets/56258612/b3a162ae-48b9-415d-bc2f-0bbefcf2a847)
+
