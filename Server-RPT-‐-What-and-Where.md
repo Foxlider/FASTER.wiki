@@ -8,7 +8,7 @@ https://community.bistudio.com/wiki/Crash_Files
 
 # Where can you find the RPT file using faster?
 
-Pretty simple - select your server Profile, Select the Profile TAB and in the bottom right, where you can read the name of your profile, right click.
+Pretty simple - open faster, select your server Profile, Select the Profile TAB and in the bottom right, where you can read the name of your profile, right click.
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/74b6a888-b422-4406-803d-a7fb2ac9dce6)
 
