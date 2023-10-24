@@ -45,6 +45,8 @@ Either untick the `AutoInit` checkbox in the "Missions" tab or restart the missi
 
 ### How do I find my server logs?
 Rightclick on the profile name which is in the bottom center (not the list on the left). The latest .rpt file in there is your server log.
+-> [more infos can be found here](https://github.com/Foxlider/FASTER/wiki/Server-RPT-%E2%80%90-What-and-Where)
+
 
 ### FASTER says my mods are up to date but the folder is empty/server complains about missing addons!
 You will have to force download the mods again by clicking on each mods "Update" button **individually**.  
