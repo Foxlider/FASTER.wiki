@@ -56,7 +56,7 @@ The Windows Task Scheduler also allows you to restart the box on a given time if
 
 
 
-### 4. Example BAT File with HC Support
+### 4. Advanced Example BAT File with HC Support
 
 ```bat
 @echo off
