@@ -1,5 +1,5 @@
 
-# Mods: When to load a Mod as "Server", "Client" or "Headless"
+# Mods: When to load a Mod as `Server`, `Client` or `Headless`
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/766822d9-a48e-4893-9ee0-db2c48790b4d)
 
@@ -20,7 +20,7 @@ If you plan to use a headless client, you can simply copy the mods from client t
 
 This is the most common, default case. 
 
-When a mod is selected in the ´Client` collumn, it means it will be loaded on **both, the server and the clients**.
+When a mod is selected in the `Client` collumn, it means it will be loaded on **both, the server and the clients**.
 
 For example, if you want to load a mission that uses certain units, vehicles etc, you need to have those assets available on the server and on the client. Same goes for mods like ACE, TFAR and most other mods.
 
