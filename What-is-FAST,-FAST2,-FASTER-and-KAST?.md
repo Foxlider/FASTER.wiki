@@ -11,3 +11,5 @@ FASTER 1.9: remake of 1.6 with new architecture, new SteamAPI handler and downlo
 KAST: 
 Brand new project as a self-hosted website to allow remote connections.
 Very far from release. It's still in conception and Proof of Concept phase.
+
+==> most feature requests most likely wont be implemented into FASTER as most DEV efforts will go towards KAST.
