@@ -4,7 +4,7 @@
 
 
 ### 1. How to get the commandline
-Faster will provide you the command lines needed to start the server in two ways:
+Faster will provide the command lines needed to start the server in two ways:
 
 
 
