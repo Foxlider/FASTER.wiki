@@ -23,6 +23,10 @@ Meaning, when you start the server with headless clients, the commandline for sa
 
 
 
+If you use multiple Headless Clients, the HC Command line will the exactly the same, just start the server.exe with the hc cmd line multiple times.
+
+
+
 
 
 
