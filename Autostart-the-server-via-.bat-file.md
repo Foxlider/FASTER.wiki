@@ -2,22 +2,20 @@
 
 
 
+### 1.A How to get the commandline for the dedicated server.
 
-### 1. How to get the commandline
-Faster will provide the command lines needed to start the server in two ways:
-
-
-
-
-
-1. In the Faster Program, in your server profile in the Profile Tab, you can find the commandline in the bottom.
+ In the Faster Program, in your server profile in the Profile Tab, you can find the commandline in the bottom.
 ![grafik](https://user-images.githubusercontent.com/56258612/186762325-815907ca-4968-4ff8-b539-5ce16154bf01.png)
 
 
+### 1.B How to get the commandline for the dedicated client / Headless Client.
 
-2. Everytime you Start the server from the same page, the most recent Command line will be put in your clipboard.
+Everytime you Start the server from the same page (Little Arrow in the bottom left), the most recent Command line will be put in your clipboard (The Ctrl + C / Ctrl + V Thingy).
 Meaning, when you start the server with headless clients, the commandline for said HC will be provided to you this way.
-![grafik](https://user-images.githubusercontent.com/56258612/186762563-087fd7be-f28f-4ec1-ab0c-61c80c40df86.png)
+
+![grafik](https://github.com/Foxlider/FASTER/assets/56258612/db63bf47-dcc3-4952-b89f-daea3e701e03)
+
+<!-- ![grafik](https://user-images.githubusercontent.com/56258612/186762563-087fd7be-f28f-4ec1-ab0c-61c80c40df86.png) -->
 
 
 
