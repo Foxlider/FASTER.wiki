@@ -10,7 +10,7 @@
 
 ### 1.B How to get the commandline for the dedicated client / Headless Client.
 
-Everytime you Start the server from the same page (Little Arrow in the bottom left), the most recent Command line will be put in your clipboard (The Ctrl + C / Ctrl + V Thingy).
+Everytime you Start the server from the same page (Little Arrow in the bottom left), the most recent Command line will be put in your windows clipboard (The Ctrl + C / Ctrl + V Thingy).
 Meaning, when you start the server with headless clients, the commandline for said HC will be provided to you this way.
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/db63bf47-dcc3-4952-b89f-daea3e701e03)
