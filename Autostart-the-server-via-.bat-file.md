@@ -10,8 +10,7 @@
 
 ### 1.B How to get the commandline for the dedicated client / Headless Client.
 
-Everytime you Start the server from the same page (Little Arrow in the bottom left), the Commandline will get dumped in your windows clipboard (The Ctrl + C / Ctrl + V Thingy).
-If you dont use any HC, it will dump the   normal server cmdline.
+Everytime you Start the server from the same page (Little Arrow in the bottom left), the Commandline will get dumped in your windows clipboard (The Ctrl + C / Ctrl + V Thingy).If you dont use any HC, it will dump the   normal server cmdline.
 If you do   use any HC, it will dump the headless client cmdline.
  
 Meaning, when you start the server with headless clients, the commandline for said HC will be provided to you this way.
