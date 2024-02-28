@@ -1,5 +1,7 @@
 ## How to setup a bat file to schedule the start of the server
 
+Faster will not manage and schedule server restarts etc for you, but you can take the command line provided by faster and use a .batch file which you can schedule with windows tools.
+
 
 
 ### 1.A How to get the commandline for the dedicated server.
