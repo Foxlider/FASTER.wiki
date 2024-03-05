@@ -1,6 +1,6 @@
 ## What are Headless Clients?
 
-Headless Clients are ArmA's way to implement Multicore/Multi-Threading Support.
+Headless Clients are ArmA's way to implement Multicore/Multi-Threading support on Dedicated Servers.
 
 Using Headless Clients is the tool to offload AI Calculations, which could otherwise overload the dedicated server itself to another process, the "dedicated client" and therefore, use a seperate CPU Core instead.
 
