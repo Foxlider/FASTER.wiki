@@ -11,6 +11,7 @@
 10. [Can't edit mission parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-cant-edit-the-missions-parameters-in-the-role-selection-screen)
 11. [Where are my server logs?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-find-my-server-logs)
 12. [Mod download incomplete/missing addons.](https://github.com/Foxlider/FASTER/wiki/FAQ#faster-says-my-mods-are-up-to-date-but-the-folder-is-emptyserver-complains-about-missing-addons)
+12. [LAN server with multiple instances](https://github.com/Foxlider/FASTER/wiki/FAQ/_edit#why-is-my-lan-server-showing-me-two-or-more-instances)
 
 ### I clicked launch for the first time and nothing happens.
 Go install DirectX and any other missing drivers. See Step by Step instructions for specifics.
@@ -52,7 +53,12 @@ Rightclick on the profile name which is in the bottom center (not the list on th
 
 ### FASTER says my mods are up to date but the folder is empty/server complains about missing addons!
 You will have to force download the mods again by clicking on each mods "Update" button **individually**.  
-There's also [this way](https://github.com/Foxlider/FASTER/wiki/Force-Recheck-of-all-mods) but you might break your FASTER config...  
+There's also [this way](https://github.com/Foxlider/FASTER/wiki/Force-Recheck-of-all-mods) but you might break your FASTER config... 
+
+### Why is my LAN server showing me two or more instances?
+When you see two instances and you are on the same network as your server then you see the LAN connection and the Internet connection to your server.
+
+More can be visible depending if you have headless client/s active as well.
 
 
 
