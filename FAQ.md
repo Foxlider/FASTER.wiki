@@ -11,7 +11,7 @@
 10. [Can't edit mission parameters.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-cant-edit-the-missions-parameters-in-the-role-selection-screen)
 11. [Where are my server logs?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-find-my-server-logs)
 12. [Mod download incomplete/missing addons.](https://github.com/Foxlider/FASTER/wiki/FAQ#faster-says-my-mods-are-up-to-date-but-the-folder-is-emptyserver-complains-about-missing-addons)
-12. [LAN server with multiple instances](https://github.com/Foxlider/FASTER/wiki/FAQ/_edit#why-is-my-lan-server-showing-me-two-or-more-instances)
+12. [LAN server with multiple instances](https://github.com/Foxlider/FASTER/wiki/FAQ#why-is-my-lan-server-showing-me-two-or-more-instances)
 
 ### I clicked launch for the first time and nothing happens.
 Go install DirectX and any other missing drivers. See Step by Step instructions for specifics.
