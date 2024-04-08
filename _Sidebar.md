@@ -27,5 +27,6 @@
 ### [Setup Headless Clients](https://github.com/Foxlider/FASTER/wiki/How-to-setup-HC-with-faster)
 ### [Mods: Server vs Client vs Headless](https://github.com/Foxlider/FASTER/wiki/Mods:-Server-vs-Client-vs-Headless)
 ### [Server RPT](https://github.com/Foxlider/FASTER/wiki/Server-RPT-‐-What-and-Where)
+### [Error Messages](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F)
 ### [Steam API Key](https://github.com/Foxlider/FASTER/wiki/Steam-API-Key)
 ### [Profiling Branch](https://github.com/Foxlider/FASTER/wiki/Profiling-Branch)
