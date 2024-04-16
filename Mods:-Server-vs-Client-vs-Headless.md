@@ -50,7 +50,7 @@ Examples here are: ShackTac Hud, DUI, JSRS, ...
 
 
 ## Optional Mods
-tba.
+introduced in `1.9.5.1`
 
 ## Key Verification
 tba.
