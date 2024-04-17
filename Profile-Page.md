@@ -1,7 +1,7 @@
 ## Profile
 ### Profile Settings
 
-![Page](https://user-images.githubusercontent.com/19773387/95013019-a8d16900-063d-11eb-8268-9895684c3446.png)
+![Page](https://github.com/Foxlider/FASTER/assets/78136088/faa57d29-919c-42a0-b0f1-134fa12c8e4b)
 
 **Profile Name** Updates the profile's name on the bottom of the page and the Profile List
 
@@ -14,9 +14,9 @@
 
 **Copy Mods keys** Copy the loaded mod keys to the keys folder
 
-**Contact DLC** Enable the contact DLC in the modlist
+**Clear Keys** Clears all keys from the keys folder
 
-**GM DLC** Enable the Creator General Mobilization DLC in the modlist
+**DLC** Select the DLC/s you want loaded onto the server
 
 You can sort the modlist mods by clicking the ID header or the Name header.
 You can also copy loaded mods from a modlist by right-clicking the header and selecting "Copy from"
@@ -25,11 +25,13 @@ The number of loaded mods is displayed at the bottom of the modlist
 **ID** The mod's ID
 > __Note :__ Local Mods also have an automatically generated ID that do not match the steam Workshop ID
 
-**Server** Ticked if the mod is enabled in the Server Only Modlist
+**Server Only** Ticked if the mod is enabled in the Server Only Modlist
 
-**Client** Ticked if the mod is enabled in the Client Modlist
+**Server + Client** Ticked if the mod is enabled in the Client Modlist
 
-**Headless** Ticked if the mod is enabled in the headless Client Modlist
+**HC** Ticked if the mod is enabled in the headless Client Modlist
+
+**OPT** Ticked if the mod is enabled in the Options Modlist
 
 **Name** The mod's name
 
@@ -38,7 +40,7 @@ The number of loaded mods is displayed at the bottom of the modlist
 - Open File Location : Will open the profile's location on disk
 - Delete Profile : Will (obviously) delete the profile
 If you hover on the profile name, the profile's ID is displayed  
-![profileName](https://user-images.githubusercontent.com/19773387/95013074-02399800-063e-11eb-9d0a-c56e1b135053.png)
+![profileName](https://github.com/Foxlider/FASTER/assets/78136088/7fc0c66d-a07b-41ce-ba11-b8ae2658da68)
 
 **Save Button** The save button will save the current settings and write the output of the panels into their respective arma3 config files
 
@@ -46,7 +48,7 @@ If you hover on the profile name, the profile's ID is displayed
 > __Note :__ The Launch Button does not update the config files so you can manually edit them if you want. You must press the Save Button to update them (Ex. when changing a mission)
 
 ## Missions
-![Missions](https://user-images.githubusercontent.com/19773387/95013028-b71f8500-063d-11eb-9b56-03b0ac4708a3.png)
+![Missions](https://github.com/Foxlider/FASTER/assets/78136088/403f69e0-0571-488d-a0c1-8aa2bc1191a8)
 
 ### Missions Panel
 ![EMS and MO](https://user-images.githubusercontent.com/19773387/95013092-285f3800-063e-11eb-871f-16e1bded1d85.png)
@@ -79,7 +81,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 
 
 ## Server
-![Server](https://user-images.githubusercontent.com/19773387/95013037-d0c0cc80-063d-11eb-8ca1-ba3f445e5461.png)
+![Server](https://github.com/Foxlider/FASTER/assets/78136088/ff7b06d3-a11b-4c66-8150-ca5b6f072985)
 
 ### Server Options
 
@@ -110,6 +112,8 @@ The output is regenerated and updated in realtime if a value above is modified.
 **Max Packet Loss** Maximum packet loss before kicking a user
 
 ### Server Advanced
+![ServerAdvanced](https://github.com/Foxlider/FASTER/assets/78136088/a326ff04-2526-42a2-a466-2d13eeceafa9)
+
 **Allow File Patching** Sets if File Patching is allowed to All Clients, Headless only or No Clients
 
 **Verify Signatures** Sets the signature verification system (the old Arma2 system is available but not advised)
@@ -118,7 +122,25 @@ The output is regenerated and updated in realtime if a value above is modified.
 
 **Kick on slow Network** If enabled, players will be kicked if they trigger one of the max values in [Network Settings](https://github.com/Foxlider/FASTER/wiki/Profile-Page#network-settings). If disabled, a message will be triggered but the player won't be kicked.
 
+**Log Objects Not Founds** To skip logging "Server: Object not found" messages
+
+**Skip Description Parsing** To skip parsing of description.ext/mission.sqm
+
+**Ignore Mission Load Errors** The mission will load no matter the amount of loading errors
+
 **Lobby Idle Timeout** Time a user is able to spend in the lobby before being kicked for inactivity
+
+**Role Idle TimeOut** Role selection timeout
+
+**Debriefing Idle Timeout** How long you can sit in the debriefing screen before timeout 
+
+**Briefing Idle Timeout** How long you can sit in the briefing screen before timeout
+
+**Voting Time Out** How long A vote lasts
+
+**Arma Units Timeout** Defines how long the player will be stuck connecting and wait for [armaUnits data](https://units.arma3.com/). Player will be notified if timeout elapsed and no units data was received
+
+**Queue Size LogG** If a players message queue gets larger then selected 1MB (Default) and `#monitor` is running, dump their messages to a logfile for analysis
 
 **Steam Protocol Max Data Size** Change this setting if the server info is not correctly displayed on the Launcher (incomplete modlist)
 > __Note :__ Some older routers do not support higher values and may cause issues.
@@ -184,7 +206,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 > __Note :__ You can manually edit the output at your liking and it will be written to the file .The content will only be rewritten if a value above is modified.
 
 ## Performance
-![Performance](https://user-images.githubusercontent.com/19773387/95013049-ddddbb80-063d-11eb-9735-fa7009dcee1b.png)
+![Performance](https://github.com/Foxlider/FASTER/assets/78136088/694f9491-434a-4678-8b12-a3b4ebb301cf)
 
 ### Performance Tweaks
 These parameters are used to set the Basic.cfg file. The default parameters are the arma3 default and should be enough for most users. 
