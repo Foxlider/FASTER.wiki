@@ -1,6 +1,6 @@
 ```as of 1.7a H5```
 1. [I clicked launch for the first time and nothing happens.](https://github.com/Foxlider/FASTER/wiki/FAQ#i-clicked-launch-for-the-first-time-and-nothing-happens)
-2. [Do my mods go into the server or client column?](https://github.com/Foxlider/FASTER/wiki/FAQ#should-i-tick-my-mods-in-the-server-client-or-headless-column)
+2. [Do my mods go into the server only or server + client column?](https://github.com/Foxlider/FASTER/wiki/FAQ#should-i-tick-my-mods-in-the-server-only-server--client-or-headless-column)
 3. [How do I become server admin?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-become-server-admin)
 4. [Mod download timeout?](https://github.com/Foxlider/FASTER/wiki/FAQ#my-mod-downloads-keep-timing-out)
 5. [How do I backup FASTER?](https://github.com/Foxlider/FASTER/wiki/FAQ#how-do-i-backup-my-faster-data)
@@ -16,8 +16,8 @@
 ### I clicked launch for the first time and nothing happens.
 Go install DirectX and any other missing drivers. See Step by Step instructions for specifics.
 
-### Should I tick my mods in the "Server", "Client" or "Headless" column?
-**Always "Client" column**. To be specific "Client" is for `-mod=`, "Server" for the `servermod=` parameter.
+### Should I tick my mods in the "Server Only", "Server + Client" or "Headless" column?
+**Golden rule "Server + Client" column** unless you know. To be specific "Server + Client" is for `-mod=`, "Server Only " for the `servermod=` parameter.
 
 ### How do I become server admin?
 Connect to server and type `#login adminpassword` in chat.
@@ -38,7 +38,7 @@ Keep in mind to copy the newly created bikey file to the servers `keys` folder o
 ### Why is my folder name called `random long string`?
 By design and can't be changed. Yes, really. This doesn't affect how the server is named as this is set in the server config.
 
-Why tho? - Because ArmA can have a severe hissy-fit if it encounteres 2 profiles with the exact same name. To avoid this, a really long and random string is being used every time a faster-serverProfile is created to identify it.
+Why tho? - Because Arma can have a severe hissy-fit if it encounteres 2 profiles with the exact same name. To avoid this, a really long and random string is being used every time a faster-serverProfile is created to identify it.
 
 ### Show launch parameters?
 Once you click launch they will be copied to your clipboard. If you have HCs enabled it'll be their launch parameters so turn them off momentarily.
