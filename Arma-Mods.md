@@ -19,6 +19,6 @@ This page replaces the Steam Mods and Local Mods page since 1.8
 
 ### Right Click 
 
-**Update** : Update mod / Mod's if using Shift to select multiple mods
-**Delete** : Delete mod / Mod's if using Shift to select multiple mods
+**Update** : Update mod / Mod's if using Shift to select multiple mods  
+**Delete** : Delete mod / Mod's if using Shift to select multiple mods  
 
