@@ -1,18 +1,24 @@
 This page replaces the Steam Mods and Local Mods page since 1.8
 
-![Page](https://user-images.githubusercontent.com/19773387/147383857-ab63ab77-aeef-42ad-8b51-e0708096fbf9.png)
+![Page](https://github.com/Foxlider/FASTER/assets/78136088/c646ddd4-9f20-4f7a-ae5f-cff15c606173)
+
 
 ### Top Panel
 
 **Plus Icon** : Add a Workshop Mod  
 **Folder Icon** : Add a Local Mod  
 **File Icon** : Import from Launcher File  
-**Clock Icon** : Check for updates  
-**Update Icon** : Update al mods  
+**Clock Icon** : Check for Updates  
+**Update Icon** : Update all Mods
+**Bin Icon** : Delete all Mods
 
 ### Mod List  
 
-**Update Icon** : Update single mod  
-**Bin Icon** : Delete mod  
 **Browser Icon** : Open Workshop Page  
 **Folder Icon** : Open Mod Folder  
+
+### Right Click 
+
+**Update** : Update mod / Mod's if using Shift to select multiple mods
+**Delete** : Delete mod / Mod's if using Shift to select multiple mods
+
