@@ -27,3 +27,7 @@ If this doesnt work, your profile might be corrupted. Press F.
 
 *the end*
 
+
+# IF YOUR FASTER KEEPS RESETTING AFTER EACH START:
+
+backup your settings you wanna keep from the previous version - try re-installing faster.
