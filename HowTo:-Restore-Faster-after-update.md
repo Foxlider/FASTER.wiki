@@ -11,9 +11,8 @@ Faster stores the Data in your window users localAppData
 Here, you try to restore the old settings from the previous version by coping the folders content into the folder of the new/current version.
 
 ⚠️⚠️⚠️⚠️ 
-```
-NOTE: This MUST be done with Faster CLOSED or the config will not 'take' and will simply be overwritten with data from the open instance of Faster.
-```
+> NOTE: This MUST be done with Faster CLOSED or the config will not 'take' and will simply be overwritten with data from the open instance of Faster.
+
 ⚠️⚠️⚠️⚠️
 
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/75f8420d-3cec-446a-b470-637b69ef814b)
