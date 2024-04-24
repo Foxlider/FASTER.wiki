@@ -36,7 +36,7 @@ backup your settings you wanna keep from the previous version - try re-installin
 
 # ⚠️ HOT AND SPICY - FASTER WIKI LIVE REPORTING FROM THE SCENE  ⚠️ 
 
-Gigachad AgentDove live from the scene:
+Gigachad AgentDove is live on site:
 
 
 > ## Faster deletes server profiles from old version.
