@@ -31,7 +31,7 @@ The number of loaded mods is displayed at the bottom of the modlist
 
 **HC** Ticked if the mod is enabled in the headless Client Modlist
 
-**OPT** Ticked if the mod is enabled in the Options Modlist
+**OPT** Ticked if the mod is enabled in the Optional Modlist
 
 **Name** The mod's name
 
@@ -180,7 +180,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 **Skip Lobby** Will skip the Mission Lobby
 > __Note :__ This setting is not always applied because it can be overwritten by many different settings
 
-**Arma Required Build** Force users to have an arma build higher that the selected number
+**Arma Required Build** Force users to have an Arma build higher that the selected number
 
 ### Logging Options 
 **On/Off** Enables or disables NetLog
