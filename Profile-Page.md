@@ -140,7 +140,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 
 **Arma Units Timeout** Defines how long the player will be stuck connecting and wait for [armaUnits data](https://units.arma3.com/). Player will be notified if timeout elapsed and no units data was received
 
-**Queue Size LogG** If a players message queue gets larger then selected 1MB (Default) and `#monitor` is running, dump their messages to a logfile for analysis
+**Queue Size LogG** If a players message queue gets larger then the selected value (Default off unless value is added) and `#monitor` is running, dump their messages to a logfile for analysis
 
 **Steam Protocol Max Data Size** Change this setting if the server info is not correctly displayed on the Launcher (incomplete modlist)
 > __Note :__ Some older routers do not support higher values and may cause issues.
