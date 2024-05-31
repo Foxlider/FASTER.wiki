@@ -1,5 +1,5 @@
-1. [Trying to update a mod and it says RateLimitExceeded/AccountLoginDeniedThrottle.](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F/#trying-to-update-a-mod-and-it-says-ratelimitexceeded)
-2. [When updating it says System.IO.FileNotFoundException.](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F/#when-updating-it-says-systemiofilenotfoundexception)
+1. [Trying to update a mod and it says `RateLimitExceeded`/`AccountLoginDeniedThrottle`.](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F/#trying-to-update-a-mod-and-it-says-ratelimitexceeded)
+2. [When updating it says `System.IO.FileNotFoundException`.](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F/#when-updating-it-says-systemiofilenotfoundexception)
 3. [When launching a server receiving `XAPOFX1_5.dll` was not found.](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F/#when-launching-a-server-receiving-xapofx1_5dll-was-not-found)
 
 ### Trying to update a mod and it says ```RateLimitExceeded```/```AccountLoginDeniedThrottle```
