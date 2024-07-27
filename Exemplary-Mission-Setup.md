@@ -105,4 +105,7 @@ You can also add your [Steam64ID](https://steamid.io/) to the "Admin ID" box to 
 
 
 ### Antistasi
-Same procedure, just different mission file. 
+Same procedure, just different mission file.
+
+Mission Names of inhouse-supported maps can be found here
+https://official-antistasi-community.github.io/A3-Antistasi-Docs/beginners_guide/raw_beginners_guide.html#how-to-set-up-a-game
