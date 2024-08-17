@@ -30,3 +30,4 @@
 ### [Error Messages](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F)
 ### [Steam API Key](https://github.com/Foxlider/FASTER/wiki/Steam-API-Key)
 ### [Profiling Branch](https://github.com/Foxlider/FASTER/wiki/Profiling-Branch)
+### [Missing server.cfg entries?](https://github.com/Foxlider/FASTER/wiki/Missing-server.cfg-params)
