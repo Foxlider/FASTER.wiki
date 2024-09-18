@@ -19,6 +19,7 @@
 ***
 ## Other
 
+### [Install Faster via Winget](https://github.com/Foxlider/FASTER/wiki/Install-Faster-via-Winget)
 ### [Setup Guide](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(1.8))
 ### [Setup Guide Video](https://github.com/Foxlider/FASTER/wiki/Setup-Guide-(Video-2022))
 ### [Setup Guide (outdated)](https://github.com/Foxlider/FASTER/wiki/Setup-Instructions(1.7))
