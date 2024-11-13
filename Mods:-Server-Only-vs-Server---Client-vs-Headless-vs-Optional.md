@@ -1,5 +1,5 @@
 
-# What does `SERVER ONLY`, `SERVER + CLIENT` `HC (Headless Client)` or `OPT (Optional)` even mean?
+# What does `SERVER ONLY`, `SERVER + CLIENT`, `HC (Headless Client)` or `OPT (Optional)` even mean?
 
 ![image](https://github.com/user-attachments/assets/0a7c831c-36a9-4ce8-9da8-437f65f38f75)
 
