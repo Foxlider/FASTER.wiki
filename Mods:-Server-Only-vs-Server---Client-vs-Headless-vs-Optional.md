@@ -9,7 +9,7 @@ Here you have to decide if you want load the mods as `SERVER ONLY`, `SERVER + CL
 
 ## The short answer is:
 
-> [!TIP]
+> [!NOTE]
 > In 95% of cases, selecting the desired mods within the `SERVER + CLIENT` collumn is what you want.
 
 If you plan to use a headless client, you can simply copy the mods from client to headless.
