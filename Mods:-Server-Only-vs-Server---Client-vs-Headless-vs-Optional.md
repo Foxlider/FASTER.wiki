@@ -38,8 +38,8 @@ When a mod is selected in the `SERVER ONLY` column, it will be loaded **only on 
 Examples usually are mods that are focused heavily on scripts that only run on the server, but will never be executed on the client.
 
 > [!Caution]
-> ONLY load a mod as Server Only if you a >9000% sure the mod is made for this and you know what you are doing!
-> Using this option without knowing what you are doing, you will end up with horrible issues that are terrible to debug.
+> ONLY load a mod as Server Only if you a >9000% sure, that the mod in question is made for this and you know what you are doing!
+> Using this option on unsuitable mods will provide you with horrible issues that are terrible to debug.
 > Trust me.
 
 Examples for these are: Simple Craters, Advanced Towing, Advanced Sling Loading, or other mods that might affect AI behavior.
