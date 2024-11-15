@@ -22,11 +22,13 @@
 
 **Password** is, as you would expect, your steam password.
 
+> [!TIP]
 > **__Quick Tip__** If you login through the SteamCMD exe manually at least once, you can remove the SteamCMD Password from FASTER. This way, you'll login automatically each time without needing to provide SteamGuard passwords
 
 ### Arma 3 Settings panel
 **Install Directory** allows you to set your Arma install directory. You can click on the folder icon or fill the field manually.
-> _note :_ If you change your Arma directory, you might have to update each mod to make sure the symlink is working properly. 
+> [!NOTE]
+> If you change your Arma directory, you might have to update each mod to make sure the symlink is working properly. 
 
 > ⚠️ DEPRECATED ⚠️  
 > **Version** Allows you to select the Arma 3 branch to check when updating. Various options are available. As of 1.7a :
