@@ -27,7 +27,7 @@
 ### [Persistent Mission Guide](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
 ### [Setup .bat File for Autostart](https://github.com/Foxlider/FASTER/wiki/Autostart-the-server-via-.bat-file)
 ### [Setup Headless Clients](https://github.com/Foxlider/FASTER/wiki/How-to-setup-HC-with-faster)
-### [Mods: Server vs Client vs Headless](https://github.com/Foxlider/FASTER/wiki/Mods:-Server-vs-Client-vs-Headless)
+### [Mods: Server Only vs Server + Client vs Headless vs Optional](https://github.com/Foxlider/FASTER/wiki/Mods:-Server-Only-vs-Server---Client-vs-Headless-vs-Optional)
 ### [Server RPT](https://github.com/Foxlider/FASTER/wiki/Server-RPT-‐-What-and-Where)
 ### [Error Messages](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F)
 ### [Steam API Key](https://github.com/Foxlider/FASTER/wiki/Steam-API-Key)
