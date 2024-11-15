@@ -1,5 +1,6 @@
 ### Liberation
->**Quick Tip:** Like with every software, remember to click save after every few step or so. (if you don't know what the save symbol is.... god are you young)
+> [!TIP]
+> **Quick Tip:** Like with every software, remember to click save after every few step or so. (if you don't know what the save symbol is.... god are you young)
 #### Basics
 
 1. Get the PBO from the [github releases](https://github.com/KillahPotatoes/KP-Liberation/releases/tag/v0.96.7a) tab. 
@@ -16,6 +17,7 @@ If it is a steam mission use [this steam workshop downloader](https://steamworks
 4. Mods are next. Create your mod preset in your local Arma launcher and export it, you'll get a HTML file.
 Go to the "Steam Mods" Main page and click the page symbol to import the HTML preset into FASTER. Click update all (clock icon) to download all missing mods.
 
+> [!TIP]
 > **Quick Tip** If you're looking to create presets from steam collections this [Preset generator](https://armapresetcreator.com/) is a great tool.
 
 
@@ -25,7 +27,8 @@ Go to the "Steam Mods" Main page and click the page symbol to import the HTML pr
 
 6. Back to your Liberation Server Profile. Click the "Load from File" button and import your HTML preset from before. This will select the correct mods to be loaded. You will see checkboxes being ticked in the "CLIENT" mod column. 
 
->If you want to use key verification click the "Copy Mods Keys" button after you have imported your HTML preset.
+> [!TIP]
+> If you want to use key verification click the "Copy Mods Keys" button after you have imported your HTML preset.
 
 ![Liberation Profile page](https://github.com/MildlyInterested/Arma3-Stuff/blob/main/FASTER_pictures/FASTER_Lib_Profile.png)
 
@@ -41,6 +44,7 @@ Go to the "Steam Mods" Main page and click the page symbol to import the HTML pr
 
 10. Comparing the suggested difficulty settings from liberation (mentioned [here](https://github.com/KillahPotatoes/KP-Liberation#recommended-difficulty-settings)) we configure our difficulty.
 
+> [!TIP]
 > **Quick Tip:** Too see what the 0,1 and 2 mean check the official BI wiki [here](https://community.bistudio.com/wiki/server.armaprofile))
 
 11. Click on "Mission selector override" and paste the Mission rotation from the Liberation github into it 
@@ -79,16 +83,19 @@ class Missions
 
 14. Choose your server name, password (if any) and admin password (strongly suggested). Basically copy all settings seen in the picture below. If you're on a home connection you can tick "UPNP" to enable automatic port forwarding.
 
+> [!TIP]
 > Change "Verify Signatures" to "Activated" if you copied mod keys earlier.
 
 You can also add your [Steam64ID](https://steamid.io/) to the "Admin ID" box to save yourself the hassle of typing in the "Adminpassword", simply doing "#login" is enough then.
 
+> [!TIP]
 > **Quick Tip:** to login as admin type "#login adminpassword" in chat, for a list of available admin commands see the [BI wiki](https://community.bistudio.com/wiki/Multiplayer_Server_Commands)
 
 ![Lib server](https://github.com/MildlyInterested/Arma3-Stuff/blob/c682e41e1d0b17357842365bb17e2a012d4593d6/FASTER_pictures/FASTER_Lib_ServerTab.png)
 
 #### Network config & Command Line arguments
 
+> [!NOTE]
 > Quick Disclaimer: these settings should work with a normal 34 player Server. Anything more and you really shouldn't be looking at this guide to get network configs. 
 
 15. Select the correct "load Performance Preset" for your bandwidth (**UPLOAD**). If there is no preset for your bandwidth select the next lowest one.
