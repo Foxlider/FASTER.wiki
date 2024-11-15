@@ -23,7 +23,7 @@
 # For Profiling branch to work you must FIRST download the main branch, click `Update` and THEN switch to profiling and update again.
 
 6. Select which CDLCs you want, enable `Profilling` Branch (its free FPS!) and then click `Update`. It will ask for your 2FA Code and then start the download.
-
+> [!IMPORTANT]
 > **READ THIS WARNING** For Profiling branch to work you must FIRST download the main branch, click `Update` and THEN switch to profiling and update again.
 
 ![image](https://user-images.githubusercontent.com/57712666/156880388-607c984f-7c76-401b-93d8-35288e1d15b9.png)
@@ -31,7 +31,7 @@
 ![grafik](https://github.com/Foxlider/FASTER/assets/56258612/956db6e9-d549-4401-92fb-fa9fcb9c4215)
 
 # Mod Download & Deployment
-
+> [!IMPORTANT]
 > **READ THIS WARNING** For Profiling branch to work you must FIRST download the main branch, click `Update` and THEN switch to profiling and update again.
 
 8. Go to the `Mods` page. Either import a mod preset or add mods one by one.
