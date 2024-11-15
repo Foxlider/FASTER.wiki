@@ -11,13 +11,14 @@
 **Clock button** Check each mod for update and notify the mod state
 
 **Update Button** Will try to update each mod 1 by 1.
-> __note__ Bigger mods (more than 1Gb) will stop the process. This button is then usually useful to update a chain of little mods. For big mods, prefer the individual update button
+> [!NOTE]
+> Bigger mods (more than 1Gb) will stop the process. This button is then usually useful to update a chain of little mods. For big mods, prefer the individual update button
 
 **Steam Button** Will scan your steamCMD directory for already downloaded mods and add them to the list
 
 ### Modlist panel
-
-> __note__ You can sort the modlist by clicking the headers
+> [!NOTE]
+> You can sort the modlist by clicking the headers
 
 **ID** Just the mod's ID
 
