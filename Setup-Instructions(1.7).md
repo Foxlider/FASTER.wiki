@@ -5,13 +5,15 @@
 ### FASTER on dedicated server
 0. Make sure you have DirectX and the following packages (linked on the bottom [of this page](https://arma3.com/requirements)) installed.
 
-> **Note:** If you double click the `arma3server_x64.exe` and it boots up fine you have everything installed, if it throws an error you don't.
+> [!NOTE]
+> If you double click the `arma3server_x64.exe` and it boots up fine you have everything installed, if it throws an error you don't.
 
 1. Download FASTER and steamCMD
 
 2. Unzip steamcmd and move it to your desired location. For this tutorial we are using `S:\Games\Arma3\steamcmd`
 
-> **Note:** This folder is where your steam mods are being saved so make sure you have enough space!
+> [!NOTE]
+> This folder is where your steam mods are being saved so make sure you have enough space!
 
 3. Unzip the FASTER release.zip and move it to your desired location. 
 For this tutorial we are using `S:\Games\Arma3\FASTER_1_7aH3` (its best practice to not have `.` or `spaces` in your file path)
@@ -44,13 +46,15 @@ The other settings in there depend on your preferences. Check if the mods you're
 
 4. In the "Performance" tab select the correct preset for your available upload speed. If there isn't one matching your upload speed select the closest preset that's *below* your upload speed.
 **DONT CHANGE ANY OTHER NETWORK SETTING!**
+> [!TIP]
 > **Quick Tip** Ticking the "Hyper threading" checkbox is advisable, you may also add the `-limitFPS=500` to the "Command Line Arguments" box.
 5. For a complete profile setup check the [Exemplary Mission Setup](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup) page.
 
 
 
 ### FASTER on client pc (if you really want to...)
-> **Warning** If you use your client Arma install NEVER let steamcmd validate your server files, 
+> [!WARNING]
+> If you use your client Arma install NEVER let steamcmd validate your server files, 
 it will overwrite your full arma install (40GB) with the server install (8GB).
 1. Download FASTER and steamCMD
 2. unzip steamcmd, put it somewhere logical like `S:\Games\Arma3\steamcmd`
@@ -60,6 +64,7 @@ For this tutorial we are using `S:\Games\Arma3\FASTER_1_7aH3` (its best practice
 5. On the Steam updater main page click the "update" button, it'll download about 10GB
 6. On the main page go to "Settings" (bottom left), "Folders to search for local mods" and click the plus icon.
 7. Select the !Workshop folder in your normal arma client install, for me that would be `S:\Games\Steam\steamapps\common\Arma 3\!Workshop`
+> [!TIP]
 > **Quick Tip** the `!Workshop` folder is hidden by default, make sure your explorer is showing you hidden folders.
 8. Now if you go to "Local Mods" main tab you'll have a list of all currently available arma mods
 9. Ignore the "Steam Mods" main tab, thats only used for dedicated server installs
