@@ -13,6 +13,7 @@
 ### [Steam Mods](https://github.com/Foxlider/FASTER/wiki/Steam-Mods-page)
 ### [Local Mods](https://github.com/Foxlider/FASTER/wiki/Local-Mods-Page)
 ### [Server Status](https://github.com/Foxlider/FASTER/wiki/Server-Status-Page)
+### [Mods: Server Only vs Server + Client vs Headless vs Optional](https://github.com/Foxlider/FASTER/wiki/Mods:-Server-Only-vs-Server---Client-vs-Headless-vs-Optional)
 ***
 ## Server profiles
 
@@ -27,13 +28,12 @@
 ### [Persistent Mission Guide](https://github.com/Foxlider/FASTER/wiki/Exemplary-Mission-Setup)
 ### [Setup .bat File for Autostart](https://github.com/Foxlider/FASTER/wiki/Autostart-the-server-via-.bat-file)
 ### [Setup Headless Clients](https://github.com/Foxlider/FASTER/wiki/How-to-setup-HC-with-faster)
-### [Mods: Server Only vs Server + Client vs Headless vs Optional](https://github.com/Foxlider/FASTER/wiki/Mods:-Server-Only-vs-Server---Client-vs-Headless-vs-Optional)
 ### [Server RPT](https://github.com/Foxlider/FASTER/wiki/Server-RPT-‐-What-and-Where)
 ### [Error Messages](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F)
 ### [Steam API Key](https://github.com/Foxlider/FASTER/wiki/Steam-API-Key)
 
 ### Settings
-### About
-#### - [What is FAST, FAST2, FASTER and KAST?](https://github.com/Foxlider/FASTER/wiki/What-is-FAST,-FAST2,-FASTER-and-KAST%3F)
+#### About
+### - [What is FAST, FAST2, FASTER and KAST?](https://github.com/Foxlider/FASTER/wiki/What-is-FAST,-FAST2,-FASTER-and-KAST%3F)
 ***
 ### [FASTER Maintenance](https://github.com/Foxlider/FASTER/wiki/FASTER_Maintenance)
