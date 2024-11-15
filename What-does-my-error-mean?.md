@@ -6,7 +6,7 @@
 Short answer you may have typed in your Username/Password in wrong, if not.  
 `Client is faulted and cannot be used: Error code: RateLimitExceeded 
 Warning: The logon may have failed due to expired sentry-data.
-If you are sure that the provided username and password are correct, consider deleting the token file for the user "" in the sentries directory.C:\Users\jup\AppData\Local\FoxliCorp.\FASTER_StrongName_X\1.9.5.1\sentries`
+If you are sure that the provided username and password are correct, consider deleting the token file for the user "" in the sentries directory.C:\Users\jup\AppData\Local\FoxliCorp.\FASTER_StrongName_X\Version_number\sentries`
 
 ### When updating it says `System.IO.FileNotFoundException`.
 Make sure you have stopped all server instances first.
