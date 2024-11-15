@@ -46,4 +46,5 @@ The program will provide you with each detected version with the date of last up
 Each profile registered in the previous version will be converted to the new system.  
 ![migration progress](https://user-images.githubusercontent.com/19773387/95339800-c2301a80-08b4-11eb-92f1-538395999fec.png)
 
-> __WARNING :__ Not all values can be converted and it's highly advised that you check again the values after conversion. For example, your profiles and names will be converted but not modlists and missions. Most values are converted but some could not.
+> [!WARNING]
+> Not all values can be converted and it's highly advised that you check again the values after conversion. For example, your profiles and names will be converted but not modlists and missions. Most values are converted but some could not.
