@@ -32,3 +32,4 @@
 ### [Steam API Key](https://github.com/Foxlider/FASTER/wiki/Steam-API-Key)
 ### [Profiling Branch](https://github.com/Foxlider/FASTER/wiki/Profiling-Branch)
 ### [Missing server.cfg entries?](https://github.com/Foxlider/FASTER/wiki/Missing-server.cfg-params)
+### [Use Faster with Steam](https://github.com/Foxlider/FASTER/wiki/Use-Faster-with-Steam)
