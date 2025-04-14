@@ -14,7 +14,7 @@ This is the wiki page for you!
 > - Steam does it somewhat similar, but not exactly.
 
 
-Keeping these points in mind, here are the basic steps to achieve said goal - **at your own risk**.
+### Keeping these points in mind, here are the basic steps to achieve said goal - **at your own risk**.
 
 - 1. its recommended to least work with a separate install of the arma3server files through faster.
   - faster does handle some things different then Steam/Arma3 itself does. (serverprofile paths and whatnot).
