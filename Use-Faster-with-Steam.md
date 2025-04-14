@@ -8,7 +8,7 @@ This is the wiki page for you!
 > While possible, Faster is not made for this usecase! Mistakes can cause a variety of wild issues, including the loss of your mod folder and worse!
 
 > [!IMPORTANT]
-> Most people active in the Faster Community do not recommend using faster this way and that’s why there is a lack in documentation.
+> Most people active in the Faster Community do not use faster that way and there cannot recommend using faster this way and that’s why there is a lack in documentation.
 
 > - faster creates symlinks from the faster selected modstage folder to the arma3(server).exe folder
 > - Steam does it somewhat similar, but not exactly.
