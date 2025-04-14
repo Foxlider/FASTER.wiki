@@ -17,8 +17,8 @@ This is the wiki page for you!
 ### Keeping these points in mind, here are the basic steps to achieve said goal - **at your own risk**.
 
 1. its recommended to least work with a separate install of the arma3server files through faster.
-  - faster does handle some things different then Steam/Arma3 itself does. (serverprofile paths and whatnot).
-    - Install arma server through faster  to seperate location, like `D:\serverArma`
+- faster does handle some things different then Steam/Arma3 itself does. (serverprofile paths and whatnot).
+- Install arma server through faster  to seperate location, like `D:\serverArma`
 2. identify the steam workshop folder for the arma mods and define that as your local mods within faster.
 
 ## How to add Steam Workshop Mods as Local Mods to Faster
