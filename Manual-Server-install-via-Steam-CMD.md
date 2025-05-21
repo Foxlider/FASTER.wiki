@@ -1,5 +1,7 @@
 If for whatever reason, you might need to update the server binaries manually, here is an example batch script to be used for it.
 
+To find potential betas and beta passwords, go here: https://community.bistudio.com/wiki/Arma_3:_Steam_Branches 
+
 ```bat
 @echo off
 
