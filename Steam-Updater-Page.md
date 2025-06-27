@@ -2,15 +2,11 @@
 
 ![Page](https://github.com/Foxlider/FASTER/assets/78136088/385991ef-dfe7-42af-be6b-256a43f47b03)
 
-⚠️ Page since 1.8 ⚠️ 
-
-![Page](https://user-images.githubusercontent.com/19773387/147384230-3da8cb8d-4a3a-4ae2-90f4-3fc90a3954ad.png)
-
 ⚠️ Page from previous versions ⚠️  
 
 ![Page](https://user-images.githubusercontent.com/19773387/95012856-2eecb000-063c-11eb-94fa-150f3133ba42.png)
 
-### Steam CMD Settings panel
+### Mod Installer Settings panel
 
 > ⚠️ DEPRECATED ⚠️  
 > **Install Directory** allows you to set your SteamCMD install directory.
@@ -45,5 +41,5 @@
 
 **Update Button** will check your Arma server integrity and will update it if necessary.
 
-### Steam CMD Output
+### Console Output
 This panel shows the output of the Updater
