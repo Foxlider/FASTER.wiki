@@ -34,3 +34,4 @@
 ### [Missing server.cfg entries?](https://github.com/Foxlider/FASTER/wiki/Missing-server.cfg-params)
 ### [Use Faster with Steam](https://github.com/Foxlider/FASTER/wiki/Use-Faster-with-Steam)
 ### [Steam CMD: Manual Server Install](https://github.com/Foxlider/FASTER/wiki/Manual-Server-install-via-Steam-CMD)
+### [Steam broke Faster...](https://github.com/Foxlider/FASTER/wiki/Steam-broke-Faster...)
