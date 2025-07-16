@@ -1,4 +1,4 @@
-## Steam broke Faster (again) and you need to update your mods?
+# Steam broke Faster (again) - How to update Mods?
 
 ### Why does this happen?
 
@@ -22,7 +22,7 @@ Keelah:
 </details>
 
 
-## How can I update my mods while Faster is getting fixed?
+# How can I update my mods while Faster is getting fixed?
 
 ## 1. The old way: Manual Upload
 
@@ -90,7 +90,7 @@ Disclaimer: This did not work for me personally, but results may vary
 </details>
 
 
-## 3. Ajelando: `I dont know how but i found a workaround`
+## 3. `Ajelando`: I dont know how but i found a workaround
 
 <details>
 <summary>How To</summary>
