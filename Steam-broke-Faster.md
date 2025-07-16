@@ -45,8 +45,12 @@ Discord User `LEO` made a Batch script to manually update your mods through stea
 
 ```
 Instructions:
-Make a .bat file and pasta the below, you'll need to use SteamCMD for it. 
-We use a diff system but same outcome, this temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
+
+Make a .bat file and paste the below, you'll need to use SteamCMD for it. 
+This temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
+1- Create a .bat file and paste the script below
+2- Set your steam cmd path / a folder for where the mods will be downloaded / steam username / the mods you want to download separated by a single space. 
+3- Run the .bat file and you will be asked to type your password. (should get cached for future downloads)
 ```
 
 ```bat
@@ -57,7 +61,6 @@ setlocal
 set STEAMCMD_PATH=C:\steamcmd\steamcmd.exe
 set MODS_DIR=D:\Arma3Server\mods
 set STEAM_USERNAME=your_steam_username
-set STEAM_PASSWORD=your_steam_password
 set MOD_IDS=450814997 583544987 2020940806
 :: ===================================
 
