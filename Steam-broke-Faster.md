@@ -1,6 +1,6 @@
-# Steam broke Faster (again) and you need to update your mods?
+## Steam broke Faster (again) and you need to update your mods?
 
-## Why does this happen?
+### Why does this happen?
 
 TLDR: Faster uses a reverse Engineered Library called Bytex. Since its reverse engineered, it will have issues any time, steam changes something in their API (SteamCMD).
 
@@ -20,14 +20,16 @@ Keelah:
 ```
 
 </details>
+
+
 ## How can I update my mods while Faster is getting fixed?
 
-### 1. The old way: Manual Upload
+## 1. The old way: Manual Upload
 - manually uploading the individual mods from your gaming pc to faster mod staging folder
 - Can take ages
 - Tedious
 
-### 2. Batch File by Discord User `LEO`
+## 2. Batch File by Discord User `LEO`
 Discord User `LEO` made a Batch script to manually update your mods through steamCMD
 > Make a .bat file and pasta the below, you'll need to use SteamCMD for it. 
 > 
@@ -78,7 +80,7 @@ Disclaimer: This did not work for me personally, but results may vary
 </details>
 
 
-### 3. `I dont know how but i found a workaround`
+## 3. `I dont know how but i found a workaround`
 ```
 Ajelando
   I dont know how but i found a workaround
