@@ -46,11 +46,12 @@ Discord User `LEO` made a Batch script to manually downloading your mods through
 ```
 Instructions:
 
-Make a .bat file and paste the below, you'll need to use SteamCMD for it. 
-This temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
-1- Create a .bat file and paste the script below
-2- Set your steam cmd path / a folder for where the mods will be downloaded / steam username / the mod you want to download (One mod only)
-3- Run the .bat file and you will be asked to type your password. (should get cached for future downloads)
+1- Create a .bat file and paste the script below.
+2- Set your steam cmd path / steam username / the mod you want to download (One mod only).
+3- Run the .bat file and you will be asked to type your password. (should get cached for future downloads).
+4- once done, you should find the mods downloaded in steamcmd\steamapps\workshop\content\107410.
+5- copy the mods you downloaded and paste in FASTER mod staging directory.
+6- click update in Faster and it will show as up to date.
 ```
 
 ```bat
@@ -59,16 +60,12 @@ setlocal
 
 :: ========== CONFIGURATION ==========
 set STEAMCMD_PATH=C:\steamcmd\steamcmd.exe
-set MODS_DIR=D:\Arma3Server\mods
 set STEAM_USERNAME=your_steam_username
 set MOD_ID=450814997
 :: ===================================
 
 :: Download the mod
 %STEAMCMD_PATH% +login %STEAM_USERNAME% %STEAM_PASSWORD% +workshop_download_item 107410 %MOD_ID% +quit
-
-:: Copy mod folder with same name (MOD_ID) – no renaming
-xcopy /E /I /Y "V:\2nd-arma3\steam\steamcmd\steamapps\workshop\content\107410\%MOD_ID%" "%MODS_DIR%\%MOD_ID%" >nul
 
 exit
 ```
