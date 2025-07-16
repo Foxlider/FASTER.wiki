@@ -62,6 +62,15 @@ pause
 ```
 Disclaimer: This did not work for me personally, but results may vary
 
+### 3. `I dont know how but i found a workaround`
+```
+Ajelando
+  I dont know how but i found a workaround
+  I used SteamCMD to re-download ACE and CBA and update Arma 3,
+  pasted the "a bunch of number" folder mod into the faster's mod staging folder,
+  and launched the server closing my eyes (i think you can do it with your eyes open too)
+```
+
 ## Got other suggestions?
 Ping People with the Wiki Contributer Role on faster Discord
 
