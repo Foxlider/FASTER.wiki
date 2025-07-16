@@ -25,19 +25,29 @@ Keelah:
 ## How can I update my mods while Faster is getting fixed?
 
 ## 1. The old way: Manual Upload
+
+<details>
+<summary>How To</summary>
+<br>
+
 - manually uploading the individual mods from your gaming pc to faster mod staging folder
 - Can take ages
 - Tedious
 
+</details>
+
 ## 2. Batch File by Discord User `LEO`
 Discord User `LEO` made a Batch script to manually update your mods through steamCMD
-> Make a .bat file and pasta the below, you'll need to use SteamCMD for it. 
-> 
-> We use a diff system but same outcome, this temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
 
 <details>
 <summary>The Batch Script</summary>
 <br>
+
+```
+Instructions:
+Make a .bat file and pasta the below, you'll need to use SteamCMD for it. 
+We use a diff system but same outcome, this temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
+```
 
 ```bat
 @echo off
@@ -80,14 +90,22 @@ Disclaimer: This did not work for me personally, but results may vary
 </details>
 
 
-## 3. `I dont know how but i found a workaround`
+## 3. Ajelando: `I dont know how but i found a workaround`
+
+<details>
+<summary>How To</summary>
+<br>
+
 ```
-Ajelando
   I dont know how but i found a workaround
   I used SteamCMD to re-download ACE and CBA and update Arma 3,
   pasted the "a bunch of number" folder mod into the faster's mod staging folder,
   and launched the server closing my eyes (i think you can do it with your eyes open too)
 ```
+
+
+</details>
+
 
 ## Got other suggestions?
 Ping People with the Wiki Contributer Role on faster Discord
