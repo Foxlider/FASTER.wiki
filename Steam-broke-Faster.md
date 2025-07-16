@@ -3,6 +3,11 @@
 ## Why does this happen?
 
 TLDR: Faster uses a reverse Engineered Library called Bytex. Since its reverse engineered, it will have issues any time, steam changes something in their API (SteamCMD).
+
+<details>
+<summary>Trivia</summary>
+<br>
+
 ```
 Father Zorn:
   silly idea, but would it be sensible to have a setting somewhere in the faster settings to say "use bytex" or "use steam API".
@@ -13,6 +18,8 @@ Keelah:
   Note : I assume you meant SteamCMD not API because FASTER never used the api directly
   Bytex is a wrapper around SteamKit2, a library used for dotnet stuff related to Steam
 ```
+
+</details>
 ## How can I update my mods while Faster is getting fixed?
 
 ### 1. The old way: Manual Upload
@@ -25,6 +32,11 @@ Discord User `LEO` made a Batch script to manually update your mods through stea
 > Make a .bat file and pasta the below, you'll need to use SteamCMD for it. 
 > 
 > We use a diff system but same outcome, this temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
+
+<details>
+<summary>The Batch Script</summary>
+<br>
+
 ```bat
 @echo off
 setlocal
@@ -61,6 +73,10 @@ echo All done.
 pause
 ```
 Disclaimer: This did not work for me personally, but results may vary
+
+
+</details>
+
 
 ### 3. `I dont know how but i found a workaround`
 ```
