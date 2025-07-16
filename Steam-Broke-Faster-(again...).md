@@ -1,0 +1,67 @@
+# Steam broke Faster (again) and you need to update your mods?
+
+## Why does this happen?
+
+TLDR: Faster uses a reverse Engineered Library called Bytex. Since its reverse engineered, it will have issues any time, steam changes something in their API (SteamCMD).
+```
+Father Zorn:
+  silly idea, but would it be sensible to have a setting somewhere in the faster settings to say "use bytex" or "use steam API".
+  so people can temporarily use steamapi to update their servers until bytex is fixed or something?
+Keelah:
+  Short : no
+  Long : SteamCMD is a piece of crap and is such a hellish thing to manage I wanted to find a backup and Bytex was it. 
+  Note : I assume you meant SteamCMD not API because FASTER never used the api directly
+  Bytex is a wrapper around SteamKit2, a library used for dotnet stuff related to Steam
+```
+## How can I update my mods while Faster is getting fixed?
+
+### 1. The old way: Manual Upload
+- manually uploading the individual mods from your gaming pc to faster mod staging folder
+- Can take ages
+- Tedious
+
+### 2. Batch File by Discord User `LEO`
+Discord User `LEO` made a Batch script to manually update your mods through steamCMD
+> Make a .bat file and pasta the below, you'll need to use SteamCMD for it. 
+> 
+> We use a diff system but same outcome, this temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
+```bat
+@echo off
+setlocal
+
+:: ========== CONFIGURATION ==========
+set STEAMCMD_PATH=C:\steamcmd\steamcmd.exe
+set MODS_DIR=D:\Arma3Server\mods
+set STEAM_USERNAME=your_steam_username
+set STEAM_PASSWORD=your_steam_password
+set MOD_IDS=450814997 583544987 2020940806
+:: ===================================
+
+:: Login once
+%STEAMCMD_PATH% +login %STEAM_USERNAME% %STEAM_PASSWORD% +quit
+
+:: Download each mod
+for %%M in (%MOD_IDS%) do (
+    echo Downloading mod ID %%M...
+    %STEAMCMD_PATH% +login %STEAM_USERNAME% %STEAM_PASSWORD% ^
+        +workshop_download_item 107410 %%M ^
+        +quit
+)
+
+:: Move mods to target folder
+echo Moving mods...
+for %%M in (%MOD_IDS%) do (
+    set MOD_FOLDER=%%M
+    if exist "steamapps\workshop\content\107410\%%M" (
+        xcopy /E /I /Y "steamapps\workshop\content\107410\%%M" "%MODS_DIR%\@mod_%%M"
+    )
+)
+
+echo All done.
+pause
+```
+Disclaimer: This did not work for me personally, but results may vary
+
+## Got other suggestions?
+Ping People with the Wiki Contributer Role on faster Discord
+
