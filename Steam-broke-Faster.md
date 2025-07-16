@@ -49,7 +49,7 @@ Instructions:
 Make a .bat file and paste the below, you'll need to use SteamCMD for it. 
 This temporary solution should work for yall to download mods manually then copy pasta to mod staging directory...
 1- Create a .bat file and paste the script below
-2- Set your steam cmd path / a folder for where the mods will be downloaded / steam username / the mods you want to download separated by a single space. 
+2- Set your steam cmd path / a folder for where the mods will be downloaded / steam username / the mod you want to download (One mod only)
 3- Run the .bat file and you will be asked to type your password. (should get cached for future downloads)
 ```
 
@@ -61,31 +61,16 @@ setlocal
 set STEAMCMD_PATH=C:\steamcmd\steamcmd.exe
 set MODS_DIR=D:\Arma3Server\mods
 set STEAM_USERNAME=your_steam_username
-set MOD_IDS=450814997 583544987 2020940806
+set MOD_ID=450814997
 :: ===================================
 
-:: Login once
-%STEAMCMD_PATH% +login %STEAM_USERNAME% %STEAM_PASSWORD% +quit
+:: Download the mod
+%STEAMCMD_PATH% +login %STEAM_USERNAME% %STEAM_PASSWORD% +workshop_download_item 107410 %MOD_ID% +quit
 
-:: Download each mod
-for %%M in (%MOD_IDS%) do (
-    echo Downloading mod ID %%M...
-    %STEAMCMD_PATH% +login %STEAM_USERNAME% %STEAM_PASSWORD% ^
-        +workshop_download_item 107410 %%M ^
-        +quit
-)
+:: Copy mod folder with same name (MOD_ID) – no renaming
+xcopy /E /I /Y "V:\2nd-arma3\steam\steamcmd\steamapps\workshop\content\107410\%MOD_ID%" "%MODS_DIR%\%MOD_ID%" >nul
 
-:: Move mods to target folder
-echo Moving mods...
-for %%M in (%MOD_IDS%) do (
-    set MOD_FOLDER=%%M
-    if exist "steamapps\workshop\content\107410\%%M" (
-        xcopy /E /I /Y "steamapps\workshop\content\107410\%%M" "%MODS_DIR%\@mod_%%M"
-    )
-)
-
-echo All done.
-pause
+exit
 ```
 Disclaimer: This did not work for me personally, but results may vary
 
