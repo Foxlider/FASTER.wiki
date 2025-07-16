@@ -37,7 +37,7 @@ Keelah:
 </details>
 
 ## 2. Batch File by Discord User `LEO`
-Discord User `LEO` made a Batch script to manually update your mods through steamCMD
+Discord User `LEO` made a Batch script to manually downloading your mods through steamCMD
 
 <details>
 <summary>The Batch Script</summary>
