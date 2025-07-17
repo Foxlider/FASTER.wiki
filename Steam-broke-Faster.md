@@ -69,8 +69,6 @@ set MOD_ID=450814997
 
 exit
 ```
-Disclaimer: This did not work for me personally, but results may vary
-
 
 </details>
 
