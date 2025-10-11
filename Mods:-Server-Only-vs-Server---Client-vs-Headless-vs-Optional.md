@@ -77,3 +77,8 @@ Examples for these are - like with HC - mostly cosmetical but not gamechanging m
 
 ## Key Verification
 FASTER is only dealing with the key verification that is in Arma. ACE whitelist is a different systems and requires you to put your `Optional Mods` in the `PBO whitelist` still.
+
+
+### How to enable Key Verification?
+
+<img width="794" height="991" alt="image" src="https://github.com/user-attachments/assets/c6de1945-5d16-4d2a-b0cb-cafc1536e9cf" />
