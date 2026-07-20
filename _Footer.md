@@ -1,1 +1,1 @@
-> This wiki is up to date for FASTER v1.8b
+> This wiki is up to date for FASTER v1.9.7.2 while keeping the 1.8 needed info in relevant section generally at the bottom of pages
