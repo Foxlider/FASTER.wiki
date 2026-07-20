@@ -1,7 +1,7 @@
 ## Profile
 ### Profile Settings
 
-![Page](https://github.com/Foxlider/FASTER/assets/78136088/faa57d29-919c-42a0-b0f1-134fa12c8e4b)
+![Page](https://github.com/user-attachments/assets/e54e30f9-d3d3-4640-adc1-6e19c77509e6)
 
 **Profile Name** Updates the profile's name on the bottom of the page and the Profile List
 
@@ -85,7 +85,7 @@ The output is regenerated and updated in realtime if a value above is modified.
 > You can manually edit the output at your liking and it will be written to the file .The content will only be rewritten if a value above is modified.
 
 ## Server
-![Server](https://github.com/Foxlider/FASTER/assets/78136088/ff7b06d3-a11b-4c66-8150-ca5b6f072985)
+![Server](https://github.com/user-attachments/assets/1020a311-c86d-4bdf-b428-f9f6b8c773ab)
 
 ### Server Options
 
@@ -115,6 +115,19 @@ The output is regenerated and updated in realtime if a value above is modified.
 **Max Ping** Maximum ping of a user before kicking him
 
 **Max Packet Loss** Maximum packet loss before kicking a user
+
+### AntiFlood Settings
+![AntiFloodSettings](https://github.com/user-attachments/assets/bc0625aa-bfce-406e-85d5-39ca1488b4e3)
+
+**Enable AntiFlood** Default off
+
+**Cycle Time** Time in seconds for each message check
+
+**Cycle Limit** Maximum messages allowed per cycle
+
+**CycleHardLimit**  Total limit of messages before instant action
+
+**EnableKick**: Kick players who spam. Off to just log the errors to RPT
 
 ### Server Advanced
 ![ServerAdvanced](https://github.com/Foxlider/FASTER/assets/78136088/a326ff04-2526-42a2-a466-2d13eeceafa9)
@@ -215,13 +228,51 @@ The output is regenerated and updated in realtime if a value above is modified.
 > You can manually edit the output at your liking and it will be written to the file .The content will only be rewritten if a value above is modified.
 
 ## Performance
-![Performance](https://github.com/Foxlider/FASTER/assets/78136088/694f9491-434a-4678-8b12-a3b4ebb301cf)
+![Performance](https://github.com/user-attachments/assets/4f89cf14-4124-4d8d-9a06-dfa1867162a3)
 
 ### Performance Tweaks
 These parameters are used to set the Basic.cfg file. The default parameters are the arma3 default and should be enough for most users. 
 Don't tweak them unless you know what you are doing as this could cause network issues and performance issues.
 Some presets are available depending on your network speed  
 ![presets](https://user-images.githubusercontent.com/19773387/95013133-7aa05900-063e-11eb-8261-07a6c5bbe5a8.png)
+
+**Server Language** Explanatory 
+
+**Force Maximum Memory** Memory allocation limit to number (in MegaBytes)
+
+**Enable Hyper Threading** Enables the use of hyper-threading CPU cores which might slightly improve performance in certain scenarios.
+
+**Force CPU Count** Define number of CPUs/cores available. 
+
+![ForceCPUCount](https://github.com/user-attachments/assets/cd211a85-3132-4a46-815a-b459dc5e1e68)
+
+**-hugePages** Enables hugepages with the default memory allocator ([malloc](https://community.bistudio.com/wiki/Arma_3:_Custom_Memory_Allocator)) for both client and server.
+
+**-loadMissionToMemory** Server will load mission into memory on first client downloading it. Then it keeps it pre-processed pre-cached in memory for next clients, saving some server CPU cycles. 
+
+**-enableSteamLogs** 
+
+**-bePath** Defines the path to BattlEye Folder
+
+**-keysFolder** Adds folders out of which .bikey files are loaded
+
+    Separated by semi-colons
+    Absolute path and multiple stacked folders are possible
+
+Example
+
+`-keysFolder=@modfolder/keys;@othermodfolder/keys;`
+
+Note that by default, the base game "keys" folder is included, but it can be excluded by having `!keys` in the list
+
+`-keysFolder=!keys;@modfolder/keys;@othermodfolder/keys;`
+
+
+**-exThreads** Option to define extra threads.
+
+    File operations - Use a dedicated thread for file operations (enabled when ExThreads is 1 or 3 or 5 or 7).
+    Texture loading - Use a dedicated thread for loading textures (enabled when ExThreads is 2 or 3 or 6 or 7).
+    Geometry loading - Use a dedicated thread for loading geometry data (enabled when ExThreads is greater than or equal to 4).
 
 **Command Line arguments** Adds arguments to the auto-generated command line. Arguments you can use and what they do can be found [Startup Parameters](https://community.bistudio.com/wiki/Arma_3:_Startup_Parameters) and [Advanced Parameters](https://community.bistudio.com/wiki/Arma_3:_Launcher_-_Advanced_Parameters)
 > [!TIP]
