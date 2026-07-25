@@ -1,4 +1,4 @@
-`Page as of 1.9.5.1`
+`Page as of 1.9.7.3`
 
 ![Page](https://github.com/Foxlider/FASTER/assets/78136088/385991ef-dfe7-42af-be6b-256a43f47b03)
 
