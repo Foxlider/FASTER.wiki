@@ -5,8 +5,6 @@
 ### [Steam Updater](https://github.com/Foxlider/FASTER/wiki/Steam-Updater-Page)
 ### [Arma Mods](https://github.com/Foxlider/FASTER/wiki/Arma-Mods)
 ### [Deployment](https://github.com/Foxlider/FASTER/wiki/Deployment-Page)
-### [Steam Mods](https://github.com/Foxlider/FASTER/wiki/Steam-Mods-page)
-### [Local Mods](https://github.com/Foxlider/FASTER/wiki/Local-Mods-Page)
 ### [Server Status](https://github.com/Foxlider/FASTER/wiki/Server-Status-Page)
 ***
 ## Server profiles
