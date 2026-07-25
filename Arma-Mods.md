@@ -1,4 +1,4 @@
-This page replaces the Steam Mods and Local Mods page since 1.1.9.7.3
+This page replaces the Steam Mods and Local Mods page since 1.9.7.3
 
 ![Page](https://github.com/user-attachments/assets/9ea27664-8008-4e52-804a-7244480cfce4)
 
@@ -26,8 +26,6 @@ This page replaces the Steam Mods and Local Mods page since 1.1.9.7.3
 **Purge & Reinstall** : Deletes Mod / Mod's folder and re installs if using Shift to select multiple Mods   
 
 ⚠️ Page from previous versions ⚠️
-
-This page replaces the Steam Mods and Local Mods page since 1.8
 
 ![Page](https://github.com/Foxlider/FASTER/assets/78136088/c646ddd4-9f20-4f7a-ae5f-cff15c606173)
 
