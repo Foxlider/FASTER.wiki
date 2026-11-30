@@ -27,6 +27,7 @@
 ### [Setup .bat File for Autostart](https://github.com/Foxlider/FASTER/wiki/Autostart-the-server-via-.bat-file)
 ### [Setup Headless Clients](https://github.com/Foxlider/FASTER/wiki/How-to-setup-HC-with-faster)
 ### [Server RPT](https://github.com/Foxlider/FASTER/wiki/Server-RPT-‐-What-and-Where)
+### [FASTER Log & debug](https://github.com/Foxlider/FASTER/wiki/FASTER-Application-Log-&-Debug-Logging)
 ### [Error Messages](https://github.com/Foxlider/FASTER/wiki/What-does-my-error-mean%3F)
 ### [Steam API Key](https://github.com/Foxlider/FASTER/wiki/Steam-API-Key)
 
